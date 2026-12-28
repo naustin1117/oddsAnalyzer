@@ -118117,3 +118117,552 @@ st-louis-blues,new-york-rangers,8477402.0,Pavel Buchnevich,Skater 1,sk1,2nd Pena
 st-louis-blues,new-york-rangers,,Aleksanteri Kaskimaki,Skater 2,sk2,2nd Penalty Kill Unit,pk2,,,False,2026-12-27
 st-louis-blues,new-york-rangers,8475764.0,Cam Fowler,Skater 3,sk3,2nd Penalty Kill Unit,pk2,17.0,,False,2026-12-27
 st-louis-blues,new-york-rangers,8478443.0,Brandon Carlo,Skater 4,sk4,2nd Penalty Kill Unit,pk2,25.0,,False,2026-12-27
+buffalo-sabres,detroit-red-wings,8484145.0,Zach Benson,Left Wing,lw,Forwards 1,f1,6.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8479420.0,Tage Thompson,Center,c,Forwards 1,f1,72.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8482659.0,Josh Doan,Right Wing,rw,Forwards 1,f1,91.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8481522.0,Peyton Krebs,Left Wing,lw,Forwards 2,f2,19.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,,Konsta Helenius,Center,c,Forwards 2,f2,94.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8482097.0,Jack Quinn,Right Wing,rw,Forwards 2,f2,22.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8479941.0,Justin Danforth,Left Wing,lw,Forwards 3,f3,15.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8483468.0,Jiri Kulich,Center,c,Forwards 3,f3,20.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8484255.0,Jason Polin,Right Wing,rw,Forwards 3,f3,14.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8479359.0,Beck Malenstyn,Left Wing,lw,Forwards 4,f4,29.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8482896.0,Tyson Kozak,Center,c,Forwards 4,f4,48.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8475842.0,Sam Carrick,Right Wing,rw,Forwards 4,f4,39.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8482803.0,Olen Zellweger,Left Defense,ld,Defense 1,d1,8.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8480839.0,Rasmus Dahlin,Right Defense,rd,Defense 1,d1,26.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8482671.0,Owen Power,Left Defense,ld,Defense 2,d2,25.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8482073.0,Braden Schneider,Right Defense,rd,Defense 2,d2,4.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8479982.0,Conor Timmins,Left Defense,ld,Defense 3,d3,21.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8484305.0,Zach Metsa,Right Defense,rd,Defense 3,d3,73.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8484145.0,Zach Benson,Skater 1,sk1,1st Powerplay Unit,pp1,6.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8482659.0,Josh Doan,Skater 2,sk2,1st Powerplay Unit,pp1,91.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8482097.0,Jack Quinn,Skater 3,sk3,1st Powerplay Unit,pp1,22.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8479420.0,Tage Thompson,Skater 4,sk4,1st Powerplay Unit,pp1,72.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8480839.0,Rasmus Dahlin,Skater 5,sk5,1st Powerplay Unit,pp1,26.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8484255.0,Jason Polin,Skater 1,sk1,2nd Powerplay Unit,pp2,14.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,,Konsta Helenius,Skater 2,sk2,2nd Powerplay Unit,pp2,94.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8483468.0,Jiri Kulich,Skater 3,sk3,2nd Powerplay Unit,pp2,20.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8482671.0,Owen Power,Skater 4,sk4,2nd Powerplay Unit,pp2,25.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8482803.0,Olen Zellweger,Skater 5,sk5,2nd Powerplay Unit,pp2,8.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8476891.0,Matt Grzelcyk,Injured Reserve 1,ir1,Injured Reserve,ir,24.0,ir,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8480807.0,Mattias Samuelsson,Injured Reserve 2,ir2,Injured Reserve,ir,23.0,out,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8483500.0,Noah Ostlund,Injured Reserve 4,ir4,Injured Reserve,ir,86.0,out,False,2026-12-28
+buffalo-sabres,detroit-red-wings,,Ukko-Pekka Luukkonen,Injured Reserve 6,ir6,Injured Reserve,ir,1.0,dtd,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8480064.0,Josh Norris,Injured Reserve 7,ir7,Injured Reserve,ir,9.0,dtd,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8475722.0,Jason Zucker,Injured Reserve 8,ir8,Injured Reserve,ir,17.0,dtd,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8482896.0,Tyson Kozak,Skater 1,sk1,1st Penalty Kill Unit,pk1,48.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8475842.0,Sam Carrick,Skater 2,sk2,1st Penalty Kill Unit,pk1,39.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8479982.0,Conor Timmins,Skater 3,sk3,1st Penalty Kill Unit,pk1,21.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8482073.0,Braden Schneider,Skater 4,sk4,1st Penalty Kill Unit,pk1,4.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8484145.0,Zach Benson,Skater 1,sk1,2nd Penalty Kill Unit,pk2,6.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8479359.0,Beck Malenstyn,Skater 2,sk2,2nd Penalty Kill Unit,pk2,29.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8482671.0,Owen Power,Skater 3,sk3,2nd Penalty Kill Unit,pk2,25.0,,False,2026-12-28
+buffalo-sabres,detroit-red-wings,8480839.0,Rasmus Dahlin,Skater 4,sk4,2nd Penalty Kill Unit,pk2,26.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8477478.0,William Carrier,Left Wing,lw,Forwards 1,f1,28.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8478427.0,Sebastian Aho,Center,c,Forwards 1,f1,20.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8480830.0,Andrei Svechnikov,Right Wing,rw,Forwards 1,f1,37.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8475791.0,Taylor Hall,Left Wing,lw,Forwards 2,f2,71.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8482702.0,Logan Stankoven,Center,c,Forwards 2,f2,22.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8482809.0,Jackson Blake,Right Wing,rw,Forwards 2,f2,53.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8477940.0,Nikolaj Ehlers,Left Wing,lw,Forwards 3,f3,27.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8473533.0,Jordan Staal,Center,c,Forwards 3,f3,11.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8482093.0,Seth Jarvis,Right Wing,rw,Forwards 3,f3,24.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8480762.0,Eric Robinson,Left Wing,lw,Forwards 4,f4,50.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8476873.0,Mark Jankowski,Center,c,Forwards 4,f4,77.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8476921.0,Jordan Martinook,Right Wing,rw,Forwards 4,f4,48.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8476958.0,Jaccob Slavin,Left Defense,ld,Defense 1,d1,74.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8478970.0,Jalen Chatfield,Right Defense,rd,Defense 1,d1,5.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8480817.0,K'Andre Miller,Left Defense,ld,Defense 2,d2,79.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8480336.0,Sean Walker,Right Defense,rd,Defense 2,d2,26.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8476906.0,Shayne Gostisbehere,Left Defense,ld,Defense 3,d3,4.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8482100.0,Alexander Nikishin,Right Defense,rd,Defense 3,d3,21.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8480830.0,Andrei Svechnikov,Skater 1,sk1,1st Powerplay Unit,pp1,37.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8478427.0,Sebastian Aho,Skater 2,sk2,1st Powerplay Unit,pp1,20.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8482809.0,Jackson Blake,Skater 3,sk3,1st Powerplay Unit,pp1,53.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8482093.0,Seth Jarvis,Skater 4,sk4,1st Powerplay Unit,pp1,24.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8476906.0,Shayne Gostisbehere,Skater 5,sk5,1st Powerplay Unit,pp1,4.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8475791.0,Taylor Hall,Skater 1,sk1,2nd Powerplay Unit,pp2,71.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8473533.0,Jordan Staal,Skater 2,sk2,2nd Powerplay Unit,pp2,11.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8482702.0,Logan Stankoven,Skater 3,sk3,2nd Powerplay Unit,pp2,22.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8477940.0,Nikolaj Ehlers,Skater 4,sk4,2nd Powerplay Unit,pp2,27.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8482100.0,Alexander Nikishin,Skater 5,sk5,2nd Powerplay Unit,pp2,21.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8473533.0,Jordan Staal,Skater 1,sk1,1st Penalty Kill Unit,pk1,11.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8476921.0,Jordan Martinook,Skater 2,sk2,1st Penalty Kill Unit,pk1,48.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8476958.0,Jaccob Slavin,Skater 3,sk3,1st Penalty Kill Unit,pk1,74.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8478970.0,Jalen Chatfield,Skater 4,sk4,1st Penalty Kill Unit,pk1,5.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8476873.0,Mark Jankowski,Skater 1,sk1,2nd Penalty Kill Unit,pk2,77.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8480762.0,Eric Robinson,Skater 2,sk2,2nd Penalty Kill Unit,pk2,50.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8480817.0,K'Andre Miller,Skater 3,sk3,2nd Penalty Kill Unit,pk2,79.0,,False,2026-12-28
+carolina-hurricanes,tampa-bay-lightning,8480336.0,Sean Walker,Skater 4,sk4,2nd Penalty Kill Unit,pk2,26.0,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8479337.0,Alex DeBrincat,Left Wing,lw,Forwards 1,f1,93.0,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8484471.0,Emmitt Finnie,Center,c,Forwards 1,f1,,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8484794.0,Michael Brandsegg-Nygård,Right Wing,rw,Forwards 1,f1,,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8483464.0,Marco Kasper,Left Wing,lw,Forwards 2,f2,,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8477429.0,Andrew Copp,Center,c,Forwards 2,f2,18.0,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8482078.0,Lucas Raymond,Right Wing,rw,Forwards 2,f2,23.0,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8477456.0,J.T. Compher,Left Wing,lw,Forwards 3,f3,37.0,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8481523.0,Kirby Dach,Center,c,Forwards 3,f3,17.0,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8478434.0,Keegan Kolesar,Right Wing,rw,Forwards 3,f3,55.0,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8479992.0,Michael Rasmussen,Left Wing,lw,Forwards 4,f4,27.0,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8484160.0,Nate Danielson,Center,c,Forwards 4,f4,29.0,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,,Carter Mazur,Right Wing,rw,Forwards 4,f4,43.0,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8481607.0,Albert Johansson,Left Defense,ld,Defense 1,d1,20.0,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8481542.0,Moritz Seider,Right Defense,rd,Defense 1,d1,53.0,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8482762.0,Simon Edvinsson,Left Defense,ld,Defense 2,d2,77.0,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8475753.0,Justin Faulk,Right Defense,rd,Defense 2,d2,72.0,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,,William Wallinder,Left Defense,ld,Defense 3,d3,54.0,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,,Anton Johansson,Right Defense,rd,Defense 3,d3,42.0,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8484794.0,Michael Brandsegg-Nygård,Skater 1,sk1,1st Powerplay Unit,pp1,,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8484471.0,Emmitt Finnie,Skater 2,sk2,1st Powerplay Unit,pp1,,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8482078.0,Lucas Raymond,Skater 3,sk3,1st Powerplay Unit,pp1,23.0,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8479337.0,Alex DeBrincat,Skater 4,sk4,1st Powerplay Unit,pp1,93.0,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8481542.0,Moritz Seider,Skater 5,sk5,1st Powerplay Unit,pp1,53.0,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8481523.0,Kirby Dach,Skater 1,sk1,2nd Powerplay Unit,pp2,17.0,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8477456.0,J.T. Compher,Skater 2,sk2,2nd Powerplay Unit,pp2,37.0,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8484160.0,Nate Danielson,Skater 3,sk3,2nd Powerplay Unit,pp2,29.0,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8475753.0,Justin Faulk,Skater 4,sk4,2nd Powerplay Unit,pp2,72.0,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8483464.0,Marco Kasper,Skater 5,sk5,2nd Powerplay Unit,pp2,,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8475279.0,Ben Chiarot,Injured Reserve 1,ir1,Injured Reserve,ir,8.0,dtd,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8478891.0,Mason Appleton,Injured Reserve 4,ir4,Injured Reserve,ir,22.0,out,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8478042.0,Viktor Arvidsson,Injured Reserve 5,ir5,Injured Reserve,ir,33.0,dtd,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8483464.0,Marco Kasper,Skater 1,sk1,1st Penalty Kill Unit,pk1,,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8478434.0,Keegan Kolesar,Skater 2,sk2,1st Penalty Kill Unit,pk1,55.0,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,,William Wallinder,Skater 3,sk3,1st Penalty Kill Unit,pk1,54.0,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8481542.0,Moritz Seider,Skater 4,sk4,1st Penalty Kill Unit,pk1,53.0,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8477429.0,Andrew Copp,Skater 1,sk1,2nd Penalty Kill Unit,pk2,18.0,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8484471.0,Emmitt Finnie,Skater 2,sk2,2nd Penalty Kill Unit,pk2,,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,8482762.0,Simon Edvinsson,Skater 3,sk3,2nd Penalty Kill Unit,pk2,77.0,,False,2026-12-28
+detroit-red-wings,buffalo-sabres,,Anton Johansson,Skater 4,sk4,2nd Penalty Kill Unit,pk2,42.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8481617.0,Vasily Podkolzin,Left Wing,lw,Forwards 1,f1,92.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8478402.0,Connor McDavid,Center,c,Forwards 1,f1,97.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8477934.0,Leon Draisaitl,Right Wing,rw,Forwards 1,f1,29.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8482703.0,Colton Dach,Left Wing,lw,Forwards 2,f2,34.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8476454.0,Ryan Nugent-Hopkins,Center,c,Forwards 2,f2,93.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8477953.0,Kasperi Kapanen,Right Wing,rw,Forwards 2,f2,42.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,,Alex Formenton,Left Wing,lw,Forwards 3,f3,26.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8477450.0,Jason Dickinson,Center,c,Forwards 3,f3,16.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8478472.0,Mathieu Joseph,Right Wing,rw,Forwards 3,f3,21.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,,Matthew Savoie,Left Wing,lw,Forwards 4,f4,22.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,,Owen Michaels,Center,c,Forwards 4,f4,43.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8479638.0,Justin Brazeau,Right Wing,rw,Forwards 4,f4,15.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8475218.0,Mattias Ekholm,Left Defense,ld,Defense 1,d1,14.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8480803.0,Evan Bouchard,Right Defense,rd,Defense 1,d1,2.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8478854.0,Ryan Shea,Left Defense,ld,Defense 2,d2,6.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8476473.0,Connor Murphy,Right Defense,rd,Defense 2,d2,5.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8478013.0,Jake Walman,Left Defense,ld,Defense 3,d3,96.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8480834.0,Ty Emberson,Right Defense,rd,Defense 3,d3,49.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8479638.0,Justin Brazeau,Skater 1,sk1,1st Powerplay Unit,pp1,15.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8476454.0,Ryan Nugent-Hopkins,Skater 2,sk2,1st Powerplay Unit,pp1,93.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8477934.0,Leon Draisaitl,Skater 3,sk3,1st Powerplay Unit,pp1,29.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8478402.0,Connor McDavid,Skater 4,sk4,1st Powerplay Unit,pp1,97.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8480803.0,Evan Bouchard,Skater 5,sk5,1st Powerplay Unit,pp1,2.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8481617.0,Vasily Podkolzin,Skater 1,sk1,2nd Powerplay Unit,pp2,92.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8482703.0,Colton Dach,Skater 2,sk2,2nd Powerplay Unit,pp2,34.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8477953.0,Kasperi Kapanen,Skater 3,sk3,2nd Powerplay Unit,pp2,42.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,,Matthew Savoie,Skater 4,sk4,2nd Powerplay Unit,pp2,22.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8478854.0,Ryan Shea,Skater 5,sk5,2nd Powerplay Unit,pp2,6.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8480831.0,Alec Regula,Injured Reserve 1,ir1,Injured Reserve,ir,,ir,False,2026-12-28
+edmonton-oilers,washington-capitals,,Frederik Andersen,Injured Reserve 2,ir2,Injured Reserve,ir,30.0,ir,False,2026-12-28
+edmonton-oilers,washington-capitals,8475786.0,Zach Hyman,Injured Reserve 5,ir5,Injured Reserve,ir,18.0,dtd,False,2026-12-28
+edmonton-oilers,washington-capitals,8480842.0,Filip Hallander,Injured Reserve 6,ir6,Injured Reserve,ir,19.0,out,False,2026-12-28
+edmonton-oilers,washington-capitals,8477953.0,Kasperi Kapanen,Skater 1,sk1,1st Penalty Kill Unit,pk1,42.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8478472.0,Mathieu Joseph,Skater 2,sk2,1st Penalty Kill Unit,pk1,21.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8480803.0,Evan Bouchard,Skater 3,sk3,1st Penalty Kill Unit,pk1,2.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8476473.0,Connor Murphy,Skater 4,sk4,1st Penalty Kill Unit,pk1,5.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8477450.0,Jason Dickinson,Skater 1,sk1,2nd Penalty Kill Unit,pk2,16.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,,Alex Formenton,Skater 2,sk2,2nd Penalty Kill Unit,pk2,26.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8478854.0,Ryan Shea,Skater 3,sk3,2nd Penalty Kill Unit,pk2,6.0,,False,2026-12-28
+edmonton-oilers,washington-capitals,8478013.0,Jake Walman,Skater 4,sk4,2nd Penalty Kill Unit,pk2,96.0,,False,2026-12-28
+florida-panthers,nashville-predators,8480801.0,Brady Tkachuk,Left Wing,lw,Forwards 1,f1,8.0,,False,2026-12-28
+florida-panthers,nashville-predators,,Aleksander Barkov,Center,c,Forwards 1,f1,16.0,,False,2026-12-28
+florida-panthers,nashville-predators,8477933.0,Sam Reinhart,Right Wing,rw,Forwards 1,f1,13.0,,False,2026-12-28
+florida-panthers,nashville-predators,8477409.0,Carter Verhaeghe,Left Wing,lw,Forwards 2,f2,23.0,,False,2026-12-28
+florida-panthers,nashville-predators,8477935.0,Sam Bennett,Center,c,Forwards 2,f2,9.0,,False,2026-12-28
+florida-panthers,nashville-predators,,Matthew Tkachuk,Right Wing,rw,Forwards 2,f2,19.0,,False,2026-12-28
+florida-panthers,nashville-predators,8480185.0,Eetu Luostarinen,Left Wing,lw,Forwards 3,f3,27.0,,False,2026-12-28
+florida-panthers,nashville-predators,8482113.0,Anton Lundell,Center,c,Forwards 3,f3,15.0,,False,2026-12-28
+florida-panthers,nashville-predators,8473419.0,Brad Marchand,Right Wing,rw,Forwards 3,f3,63.0,,False,2026-12-28
+florida-panthers,nashville-predators,,Sandis Vilmanis,Left Wing,lw,Forwards 4,f4,95.0,,False,2026-12-28
+florida-panthers,nashville-predators,8474189.0,Lars Eller,Center,c,Forwards 4,f4,20.0,,False,2026-12-28
+florida-panthers,nashville-predators,8477903.0,Garnet Hathaway,Right Wing,rw,Forwards 4,f4,21.0,,False,2026-12-28
+florida-panthers,nashville-predators,8478055.0,Gustav Forsling,Left Defense,ld,Defense 1,d1,42.0,,False,2026-12-28
+florida-panthers,nashville-predators,8477932.0,Aaron Ekblad,Right Defense,rd,Defense 1,d1,5.0,,False,2026-12-28
+florida-panthers,nashville-predators,8478859.0,Niko Mikkola,Left Defense,ld,Defense 2,d2,77.0,,False,2026-12-28
+florida-panthers,nashville-predators,8477495.0,Seth Jones,Right Defense,rd,Defense 2,d2,3.0,,False,2026-12-28
+florida-panthers,nashville-predators,8484304.0,Uvis Balinskis,Left Defense,ld,Defense 3,d3,26.0,,False,2026-12-28
+florida-panthers,nashville-predators,8475179.0,Dmitry Kulikov,Right Defense,rd,Defense 3,d3,7.0,,False,2026-12-28
+florida-panthers,nashville-predators,8480801.0,Brady Tkachuk,Skater 1,sk1,1st Powerplay Unit,pp1,8.0,,False,2026-12-28
+florida-panthers,nashville-predators,,Aleksander Barkov,Skater 2,sk2,1st Powerplay Unit,pp1,16.0,,False,2026-12-28
+florida-panthers,nashville-predators,8477933.0,Sam Reinhart,Skater 3,sk3,1st Powerplay Unit,pp1,13.0,,False,2026-12-28
+florida-panthers,nashville-predators,8477495.0,Seth Jones,Skater 4,sk4,1st Powerplay Unit,pp1,3.0,,False,2026-12-28
+florida-panthers,nashville-predators,,Matthew Tkachuk,Skater 5,sk5,1st Powerplay Unit,pp1,19.0,,False,2026-12-28
+florida-panthers,nashville-predators,8477935.0,Sam Bennett,Skater 1,sk1,2nd Powerplay Unit,pp2,9.0,,False,2026-12-28
+florida-panthers,nashville-predators,8482113.0,Anton Lundell,Skater 2,sk2,2nd Powerplay Unit,pp2,15.0,,False,2026-12-28
+florida-panthers,nashville-predators,8473419.0,Brad Marchand,Skater 3,sk3,2nd Powerplay Unit,pp2,63.0,,False,2026-12-28
+florida-panthers,nashville-predators,8477932.0,Aaron Ekblad,Skater 4,sk4,2nd Powerplay Unit,pp2,5.0,,False,2026-12-28
+florida-panthers,nashville-predators,8477409.0,Carter Verhaeghe,Skater 5,sk5,2nd Powerplay Unit,pp2,23.0,,False,2026-12-28
+florida-panthers,nashville-predators,8479981.0,Jonah Gadjovich,Injured Reserve 1,ir1,Injured Reserve,ir,12.0,ir,False,2026-12-28
+florida-panthers,nashville-predators,,Aleksander Barkov,Skater 1,sk1,1st Penalty Kill Unit,pk1,16.0,,False,2026-12-28
+florida-panthers,nashville-predators,8477933.0,Sam Reinhart,Skater 2,sk2,1st Penalty Kill Unit,pk1,13.0,,False,2026-12-28
+florida-panthers,nashville-predators,8478055.0,Gustav Forsling,Skater 3,sk3,1st Penalty Kill Unit,pk1,42.0,,False,2026-12-28
+florida-panthers,nashville-predators,8477932.0,Aaron Ekblad,Skater 4,sk4,1st Penalty Kill Unit,pk1,5.0,,False,2026-12-28
+florida-panthers,nashville-predators,8482113.0,Anton Lundell,Skater 1,sk1,2nd Penalty Kill Unit,pk2,15.0,,False,2026-12-28
+florida-panthers,nashville-predators,8480185.0,Eetu Luostarinen,Skater 2,sk2,2nd Penalty Kill Unit,pk2,27.0,,False,2026-12-28
+florida-panthers,nashville-predators,8478859.0,Niko Mikkola,Skater 3,sk3,2nd Penalty Kill Unit,pk2,77.0,,False,2026-12-28
+florida-panthers,nashville-predators,8477495.0,Seth Jones,Skater 4,sk4,2nd Penalty Kill Unit,pk2,3.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8478550.0,Artemi Panarin,Left Wing,lw,Forwards 1,f1,10.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8482155.0,Alex Laferriere,Center,c,Forwards 1,f1,14.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8477960.0,Adrian Kempe,Right Wing,rw,Forwards 1,f1,9.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8477942.0,Kevin Fiala,Left Wing,lw,Forwards 2,f2,22.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8482124.0,Quinton Byfield,Center,c,Forwards 2,f2,55.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8475692.0,Mats Zuccarello,Right Wing,rw,Forwards 2,f2,36.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8479675.0,Trevor Moore,Left Wing,lw,Forwards 3,f3,12.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8475287.0,Erik Haula,Center,c,Forwards 3,f3,56.0,,True,2026-12-28
+los-angeles-kings,vancouver-canucks,8476469.0,Joel Armia,Right Wing,rw,Forwards 3,f3,40.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,,Andre Lee,Left Wing,lw,Forwards 4,f4,,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8476872.0,Scott Laughton,Center,c,Forwards 4,f4,21.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8481532.0,Alex Turcotte,Right Wing,rw,Forwards 4,f4,15.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,,Erik Gustafsson,Left Defense,ld,Defense 1,d1,64.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8482730.0,Brandt Clarke,Right Defense,rd,Defense 1,d1,92.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8475208.0,Brian Dumoulin,Left Defense,ld,Defense 2,d2,2.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8474563.0,Drew Doughty,Right Defense,rd,Defense 2,d2,8.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8476441.0,Joel Edmundson,Left Defense,ld,Defense 3,d3,6.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8476879.0,Cody Ceci,Right Defense,rd,Defense 3,d3,44.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8482124.0,Quinton Byfield,Skater 1,sk1,1st Powerplay Unit,pp1,55.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8482155.0,Alex Laferriere,Skater 2,sk2,1st Powerplay Unit,pp1,14.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8477960.0,Adrian Kempe,Skater 3,sk3,1st Powerplay Unit,pp1,9.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8478550.0,Artemi Panarin,Skater 4,sk4,1st Powerplay Unit,pp1,10.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8482730.0,Brandt Clarke,Skater 5,sk5,1st Powerplay Unit,pp1,92.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8477942.0,Kevin Fiala,Skater 1,sk1,2nd Powerplay Unit,pp2,22.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8475287.0,Erik Haula,Skater 2,sk2,2nd Powerplay Unit,pp2,56.0,,True,2026-12-28
+los-angeles-kings,vancouver-canucks,8475692.0,Mats Zuccarello,Skater 3,sk3,2nd Powerplay Unit,pp2,36.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8478550.0,Artemi Panarin,Skater 4,sk4,2nd Powerplay Unit,pp2,10.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,,Erik Gustafsson,Skater 5,sk5,2nd Powerplay Unit,pp2,64.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,,Darcy Kuemper,Injured Reserve 1,ir1,Injured Reserve,ir,35.0,out,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8479998.0,Mikey Anderson,Injured Reserve 2,ir2,Injured Reserve,ir,44.0,ir,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8476872.0,Scott Laughton,Skater 1,sk1,1st Penalty Kill Unit,pk1,21.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,,Andre Lee,Skater 2,sk2,1st Penalty Kill Unit,pk1,,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8476441.0,Joel Edmundson,Skater 3,sk3,1st Penalty Kill Unit,pk1,6.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8474563.0,Drew Doughty,Skater 4,sk4,1st Penalty Kill Unit,pk1,8.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8479675.0,Trevor Moore,Skater 1,sk1,2nd Penalty Kill Unit,pk2,12.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8476469.0,Joel Armia,Skater 2,sk2,2nd Penalty Kill Unit,pk2,40.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8475208.0,Brian Dumoulin,Skater 3,sk3,2nd Penalty Kill Unit,pk2,2.0,,False,2026-12-28
+los-angeles-kings,vancouver-canucks,8482730.0,Brandt Clarke,Skater 4,sk4,2nd Penalty Kill Unit,pk2,92.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8478864.0,Kirill Kaprizov,Left Wing,lw,Forwards 1,f1,97.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8478493.0,Joel Eriksson Ek,Center,c,Forwards 1,f1,14.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8481557.0,Matt Boldy,Right Wing,rw,Forwards 1,f1,12.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8476399.0,Blake Coleman,Left Wing,lw,Forwards 2,f2,20.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8483525.0,Danila Yurov,Center,c,Forwards 2,f2,22.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,,Maxim Shabanov,Right Wing,rw,Forwards 2,f2,49.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8475220.0,Marcus Foligno,Left Wing,lw,Forwards 3,f3,17.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8477446.0,Michael McCarron,Center,c,Forwards 3,f3,47.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8481553.0,Bobby Brink,Right Wing,rw,Forwards 3,f3,10.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,,Rieger Lorenz,Left Wing,lw,Forwards 4,f4,61.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8477451.0,Ryan Hartman,Center,c,Forwards 4,f4,38.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8473422.0,Nick Foligno,Right Wing,rw,Forwards 4,f4,17.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8480800.0,Quinn Hughes,Left Defense,ld,Defense 1,d1,43.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8474716.0,Jared Spurgeon,Right Defense,rd,Defense 1,d1,46.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8476463.0,Jonas Brodin,Left Defense,ld,Defense 2,d2,25.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8482122.0,Brock Faber,Right Defense,rd,Defense 2,d2,7.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,,Olli Maatta,Left Defense,ld,Defense 3,d3,3.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,,Matt Kiersted,Right Defense,rd,Defense 3,d3,26.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8481557.0,Matt Boldy,Skater 1,sk1,1st Powerplay Unit,pp1,12.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8478493.0,Joel Eriksson Ek,Skater 2,sk2,1st Powerplay Unit,pp1,14.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,,Maxim Shabanov,Skater 3,sk3,1st Powerplay Unit,pp1,49.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8480800.0,Quinn Hughes,Skater 4,sk4,1st Powerplay Unit,pp1,43.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8478864.0,Kirill Kaprizov,Skater 5,sk5,1st Powerplay Unit,pp1,97.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8476399.0,Blake Coleman,Skater 1,sk1,2nd Powerplay Unit,pp2,20.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8483525.0,Danila Yurov,Skater 2,sk2,2nd Powerplay Unit,pp2,22.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8477451.0,Ryan Hartman,Skater 3,sk3,2nd Powerplay Unit,pp2,38.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8482122.0,Brock Faber,Skater 4,sk4,2nd Powerplay Unit,pp2,7.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8481553.0,Bobby Brink,Skater 5,sk5,2nd Powerplay Unit,pp2,10.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8478508.0,Yakov Trenin,Injured Reserve 1,ir1,Injured Reserve,ir,13.0,out,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8474567.0,Zach Bogosian,Injured Reserve 2,ir2,Injured Reserve,ir,24.0,out,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8477446.0,Michael McCarron,Skater 1,sk1,1st Penalty Kill Unit,pk1,47.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8476399.0,Blake Coleman,Skater 2,sk2,1st Penalty Kill Unit,pk1,20.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,,Olli Maatta,Skater 3,sk3,1st Penalty Kill Unit,pk1,3.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8474716.0,Jared Spurgeon,Skater 4,sk4,1st Penalty Kill Unit,pk1,46.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8483525.0,Danila Yurov,Skater 1,sk1,2nd Penalty Kill Unit,pk2,22.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8481557.0,Matt Boldy,Skater 2,sk2,2nd Penalty Kill Unit,pk2,12.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8476463.0,Jonas Brodin,Skater 3,sk3,2nd Penalty Kill Unit,pk2,25.0,,False,2026-12-28
+minnesota-wild,vegas-golden-knights,8482122.0,Brock Faber,Skater 4,sk4,2nd Penalty Kill Unit,pk2,7.0,,False,2026-12-28
+nashville-predators,florida-panthers,8474564.0,Steven Stamkos,Left Wing,lw,Forwards 1,f1,91.0,,False,2026-12-28
+nashville-predators,florida-panthers,8475158.0,Ryan O'Reilly,Center,c,Forwards 1,f1,90.0,,False,2026-12-28
+nashville-predators,florida-panthers,8476539.0,Jonathan Marchessault,Right Wing,rw,Forwards 1,f1,81.0,,False,2026-12-28
+nashville-predators,florida-panthers,8476887.0,Filip Forsberg,Left Wing,lw,Forwards 2,f2,9.0,,False,2026-12-28
+nashville-predators,florida-panthers,8483524.0,Shane Wright,Center,c,Forwards 2,f2,15.0,,False,2026-12-28
+nashville-predators,florida-panthers,,Nils Hoglander,Right Wing,rw,Forwards 2,f2,21.0,,False,2026-12-28
+nashville-predators,florida-panthers,8475799.0,Nino Niederreiter,Left Wing,lw,Forwards 3,f3,62.0,,False,2026-12-28
+nashville-predators,florida-panthers,,Alex Kerfoot,Center,c,Forwards 3,f3,14.0,,False,2026-12-28
+nashville-predators,florida-panthers,,Reid Schaefer,Right Wing,rw,Forwards 3,f3,49.0,,False,2026-12-28
+nashville-predators,florida-panthers,8479525.0,Ross Colton,Left Wing,lw,Forwards 4,f4,79.0,,False,2026-12-28
+nashville-predators,florida-panthers,8480835.0,Jack Drury,Center,c,Forwards 4,f4,18.0,,False,2026-12-28
+nashville-predators,florida-panthers,8481726.0,Adam Edstrom,Right Wing,rw,Forwards 4,f4,84.0,,False,2026-12-28
+nashville-predators,florida-panthers,8474600.0,Roman Josi,Left Defense,ld,Defense 1,d1,59.0,,False,2026-12-28
+nashville-predators,florida-panthers,8482482.0,Adam Wilsby,Right Defense,rd,Defense 1,d1,2.0,,False,2026-12-28
+nashville-predators,florida-panthers,8476869.0,Brady Skjei,Left Defense,ld,Defense 2,d2,76.0,,False,2026-12-28
+nashville-predators,florida-panthers,8482094.0,Daemon Hunt,Right Defense,rd,Defense 2,d2,52.0,,False,2026-12-28
+nashville-predators,florida-panthers,8479980.0,Nicolas Hague,Left Defense,ld,Defense 3,d3,41.0,,False,2026-12-28
+nashville-predators,florida-panthers,8481593.0,Jayden Struble,Right Defense,rd,Defense 3,d3,3.0,,False,2026-12-28
+nashville-predators,florida-panthers,8476887.0,Filip Forsberg,Skater 1,sk1,1st Powerplay Unit,pp1,9.0,,False,2026-12-28
+nashville-predators,florida-panthers,8475158.0,Ryan O'Reilly,Skater 2,sk2,1st Powerplay Unit,pp1,90.0,,False,2026-12-28
+nashville-predators,florida-panthers,8476539.0,Jonathan Marchessault,Skater 3,sk3,1st Powerplay Unit,pp1,81.0,,False,2026-12-28
+nashville-predators,florida-panthers,8474564.0,Steven Stamkos,Skater 4,sk4,1st Powerplay Unit,pp1,91.0,,False,2026-12-28
+nashville-predators,florida-panthers,8474600.0,Roman Josi,Skater 5,sk5,1st Powerplay Unit,pp1,59.0,,False,2026-12-28
+nashville-predators,florida-panthers,8479525.0,Ross Colton,Skater 1,sk1,2nd Powerplay Unit,pp2,79.0,,False,2026-12-28
+nashville-predators,florida-panthers,,Alex Kerfoot,Skater 2,sk2,2nd Powerplay Unit,pp2,14.0,,False,2026-12-28
+nashville-predators,florida-panthers,,Nils Hoglander,Skater 3,sk3,2nd Powerplay Unit,pp2,21.0,,False,2026-12-28
+nashville-predators,florida-panthers,8483524.0,Shane Wright,Skater 4,sk4,2nd Powerplay Unit,pp2,15.0,,False,2026-12-28
+nashville-predators,florida-panthers,8476869.0,Brady Skjei,Skater 5,sk5,2nd Powerplay Unit,pp2,76.0,,False,2026-12-28
+nashville-predators,florida-panthers,8482145.0,Mavrik Bourque,Injured Reserve 1,ir1,Injured Reserve,ir,22.0,out,False,2026-12-28
+nashville-predators,florida-panthers,8480835.0,Jack Drury,Skater 1,sk1,1st Penalty Kill Unit,pk1,18.0,,False,2026-12-28
+nashville-predators,florida-panthers,,Alex Kerfoot,Skater 2,sk2,1st Penalty Kill Unit,pk1,14.0,,False,2026-12-28
+nashville-predators,florida-panthers,8476869.0,Brady Skjei,Skater 3,sk3,1st Penalty Kill Unit,pk1,76.0,,False,2026-12-28
+nashville-predators,florida-panthers,8481593.0,Jayden Struble,Skater 4,sk4,1st Penalty Kill Unit,pk1,3.0,,False,2026-12-28
+nashville-predators,florida-panthers,8475158.0,Ryan O'Reilly,Skater 1,sk1,2nd Penalty Kill Unit,pk2,90.0,,False,2026-12-28
+nashville-predators,florida-panthers,8481726.0,Adam Edstrom,Skater 2,sk2,2nd Penalty Kill Unit,pk2,84.0,,False,2026-12-28
+nashville-predators,florida-panthers,8482482.0,Adam Wilsby,Skater 3,sk3,2nd Penalty Kill Unit,pk2,2.0,,False,2026-12-28
+nashville-predators,florida-panthers,8474600.0,Roman Josi,Skater 4,sk4,2nd Penalty Kill Unit,pk2,59.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,,Ivar Stenberg,Left Wing,lw,Forwards 1,f1,41.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8484801.0,Macklin Celebrini,Center,c,Forwards 1,f1,71.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8484227.0,Will Smith,Right Wing,rw,Forwards 1,f1,2.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8475726.0,Tyler Toffoli,Left Wing,lw,Forwards 2,f2,73.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8477505.0,Alexander Wennberg,Center,c,Forwards 2,f2,21.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8480748.0,Kiefer Sherwood,Right Wing,rw,Forwards 2,f2,44.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8478975.0,Mason Marchment,Left Wing,lw,Forwards 3,f3,27.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8478874.0,Adam Gaudette,Center,c,Forwards 3,f3,81.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8484911.0,Collin Graf,Right Wing,rw,Forwards 3,f3,51.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8476624.0,Barclay Goodrow,Left Wing,lw,Forwards 4,f4,23.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8480848.0,Ty Dellandrea,Center,c,Forwards 4,f4,10.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,,Cameron Lund,Right Wing,rw,Forwards 4,f4,46.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8477498.0,Darnell Nurse,Left Defense,ld,Defense 1,d1,25.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,,Luca Cagnoni,Right Defense,rd,Defense 1,d1,42.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8484806.0,Sam Dickinson,Left Defense,ld,Defense 2,d2,,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8476885.0,Jacob Trouba,Right Defense,rd,Defense 2,d2,65.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8475200.0,Dmitry Orlov,Left Defense,ld,Defense 3,d3,9.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8480891.0,Michael Kesselring,Right Defense,rd,Defense 3,d3,7.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,,Ivar Stenberg,Skater 1,sk1,1st Powerplay Unit,pp1,41.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8477505.0,Alexander Wennberg,Skater 2,sk2,1st Powerplay Unit,pp1,21.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8484227.0,Will Smith,Skater 3,sk3,1st Powerplay Unit,pp1,2.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8484801.0,Macklin Celebrini,Skater 4,sk4,1st Powerplay Unit,pp1,71.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,,Luca Cagnoni,Skater 5,sk5,1st Powerplay Unit,pp1,42.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8480748.0,Kiefer Sherwood,Skater 1,sk1,2nd Powerplay Unit,pp2,44.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8478874.0,Adam Gaudette,Skater 2,sk2,2nd Powerplay Unit,pp2,81.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8478975.0,Mason Marchment,Skater 3,sk3,2nd Powerplay Unit,pp2,27.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8475200.0,Dmitry Orlov,Skater 4,sk4,2nd Powerplay Unit,pp2,9.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8475726.0,Tyler Toffoli,Skater 5,sk5,2nd Powerplay Unit,pp2,73.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,,Igor Chernyshov,Injured Reserve 1,ir1,Injured Reserve,ir,92.0,ir,False,2026-12-28
+san-jose-sharks,winnipeg-jets,,Quentin Musty,Injured Reserve 2,ir2,Injured Reserve,ir,13.0,ir,False,2026-12-28
+san-jose-sharks,winnipeg-jets,,Yaroslav Askarov,Injured Reserve 3,ir3,Injured Reserve,ir,30.0,ir,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8482859.0,Zack Ostapchuk,Injured Reserve 4,ir4,Injured Reserve,ir,63.0,ir,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8485402.0,Michael Misa,Injured Reserve 5,ir5,Injured Reserve,ir,77.0,dtd,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8477505.0,Alexander Wennberg,Skater 1,sk1,1st Penalty Kill Unit,pk1,21.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8484911.0,Collin Graf,Skater 2,sk2,1st Penalty Kill Unit,pk1,51.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8477498.0,Darnell Nurse,Skater 3,sk3,1st Penalty Kill Unit,pk1,25.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8476885.0,Jacob Trouba,Skater 4,sk4,1st Penalty Kill Unit,pk1,65.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8476624.0,Barclay Goodrow,Skater 1,sk1,2nd Penalty Kill Unit,pk2,23.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8480748.0,Kiefer Sherwood,Skater 2,sk2,2nd Penalty Kill Unit,pk2,44.0,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8484806.0,Sam Dickinson,Skater 3,sk3,2nd Penalty Kill Unit,pk2,,,False,2026-12-28
+san-jose-sharks,winnipeg-jets,8480891.0,Michael Kesselring,Skater 4,sk4,2nd Penalty Kill Unit,pk2,7.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8482201.0,Gage Goncalves,Left Wing,lw,Forwards 1,f1,93.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8478010.0,Brayden Point,Center,c,Forwards 1,f1,21.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8476453.0,Nikita Kucherov,Right Wing,rw,Forwards 1,f1,86.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8478519.0,Anthony Cirelli,Left Wing,lw,Forwards 2,f2,71.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8483752.0,Dominic James,Center,c,Forwards 2,f2,17.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8477404.0,Jake Guentzel,Right Wing,rw,Forwards 2,f2,59.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8481624.0,Ilya Mikheyev,Left Wing,lw,Forwards 3,f3,95.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8476878.0,Zemgus Girgensons,Center,c,Forwards 3,f3,28.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8475167.0,Victor Hedman,Right Wing,rw,Forwards 3,f3,77.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8479705.0,Jeffrey Viel,Left Wing,lw,Forwards 4,f4,28.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,,Lucas Mercuri,Center,c,Forwards 4,f4,75.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8477149.0,Scott Sabourin,Right Wing,rw,Forwards 4,f4,46.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8482655.0,J.J. Moser,Left Defense,ld,Defense 1,d1,90.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8474590.0,John Carlson,Right Defense,rd,Defense 1,d1,74.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8474151.0,Ryan McDonagh,Left Defense,ld,Defense 2,d2,27.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8478416.0,Erik Cernak,Right Defense,rd,Defense 2,d2,81.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8480426.0,Charle-Edouard D'Astous,Left Defense,ld,Defense 3,d3,51.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,,Maxwell Crozier,Right Defense,rd,Defense 3,d3,24.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8477404.0,Jake Guentzel,Skater 1,sk1,1st Powerplay Unit,pp1,59.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8478519.0,Anthony Cirelli,Skater 2,sk2,1st Powerplay Unit,pp1,71.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8476453.0,Nikita Kucherov,Skater 3,sk3,1st Powerplay Unit,pp1,86.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8478010.0,Brayden Point,Skater 4,sk4,1st Powerplay Unit,pp1,21.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8474590.0,John Carlson,Skater 5,sk5,1st Powerplay Unit,pp1,74.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8481624.0,Ilya Mikheyev,Skater 1,sk1,2nd Powerplay Unit,pp2,95.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8483752.0,Dominic James,Skater 2,sk2,2nd Powerplay Unit,pp2,17.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8482201.0,Gage Goncalves,Skater 3,sk3,2nd Powerplay Unit,pp2,93.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8480426.0,Charle-Edouard D'Astous,Skater 4,sk4,2nd Powerplay Unit,pp2,51.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8475167.0,Victor Hedman,Skater 5,sk5,2nd Powerplay Unit,pp2,77.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8480995.0,Pontus Holmberg,Injured Reserve 1,ir1,Injured Reserve,ir,29.0,ir,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8483447.0,Conor Geekie,Injured Reserve 2,ir2,Injured Reserve,ir,14.0,ir,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8482929.0,Emil Lilleberg,Injured Reserve 3,ir3,Injured Reserve,ir,,ir,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8476826.0,Yanni Gourde,Injured Reserve 4,ir4,Injured Reserve,ir,37.0,out,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,,Sam O'Reilly,Injured Reserve 5,ir5,Injured Reserve,ir,23.0,out,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8479542.0,Brandon Hagel,Injured Reserve 6,ir6,Injured Reserve,ir,38.0,dtd,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8476878.0,Zemgus Girgensons,Skater 1,sk1,1st Penalty Kill Unit,pk1,28.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8481624.0,Ilya Mikheyev,Skater 2,sk2,1st Penalty Kill Unit,pk1,95.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8474151.0,Ryan McDonagh,Skater 3,sk3,1st Penalty Kill Unit,pk1,27.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8478416.0,Erik Cernak,Skater 4,sk4,1st Penalty Kill Unit,pk1,81.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8478519.0,Anthony Cirelli,Skater 1,sk1,2nd Penalty Kill Unit,pk2,71.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8477404.0,Jake Guentzel,Skater 2,sk2,2nd Penalty Kill Unit,pk2,59.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8475167.0,Victor Hedman,Skater 3,sk3,2nd Penalty Kill Unit,pk2,77.0,,False,2026-12-28
+tampa-bay-lightning,carolina-hurricanes,8482655.0,J.J. Moser,Skater 4,sk4,2nd Penalty Kill Unit,pk2,90.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8483499.0,Liam Ohgren,Left Wing,lw,Forwards 1,f1,92.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8482079.0,Marco Rossi,Center,c,Forwards 1,f1,23.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8478444.0,Brock Boeser,Right Wing,rw,Forwards 1,f1,6.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8482055.0,Drew O'Connor,Left Wing,lw,Forwards 2,f2,18.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,,Ty Mueller,Center,c,Forwards 2,f2,39.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8481024.0,Linus Karlsson,Right Wing,rw,Forwards 2,f2,94.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,,Trey Fix-Wolansky,Left Wing,lw,Forwards 3,f3,,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8484901.0,Jacob Quillan,Center,c,Forwards 3,f3,62.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,,Jonathan Lekkerimaki,Right Wing,rw,Forwards 3,f3,88.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8481032.0,Paul Cotter,Left Wing,lw,Forwards 4,f4,47.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,,Chase Wouters,Center,c,Forwards 4,f4,21.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8475848.0,Brendan Gallagher,Right Wing,rw,Forwards 4,f4,11.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,,Elias Nils Pettersson,Left Defense,ld,Defense 1,d1,25.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8479425.0,Filip Hronek,Right Defense,rd,Defense 1,d1,17.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8476467.0,Jamie Oleksiak,Left Defense,ld,Defense 2,d2,4.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8484240.0,Tom Willander,Right Defense,rd,Defense 2,d2,5.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,,Kirill Kudryavtsev,Left Defense,ld,Defense 3,d3,59.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8474568.0,Luke Schenn,Right Defense,rd,Defense 3,d3,2.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,,Jonathan Lekkerimaki,Skater 1,sk1,1st Powerplay Unit,pp1,88.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8482079.0,Marco Rossi,Skater 2,sk2,1st Powerplay Unit,pp1,23.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8478444.0,Brock Boeser,Skater 3,sk3,1st Powerplay Unit,pp1,6.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8479425.0,Filip Hronek,Skater 4,sk4,1st Powerplay Unit,pp1,17.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8483499.0,Liam Ohgren,Skater 5,sk5,1st Powerplay Unit,pp1,92.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8481032.0,Paul Cotter,Skater 1,sk1,2nd Powerplay Unit,pp2,47.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8481024.0,Linus Karlsson,Skater 2,sk2,2nd Powerplay Unit,pp2,94.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8482055.0,Drew O'Connor,Skater 3,sk3,2nd Powerplay Unit,pp2,18.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8484240.0,Tom Willander,Skater 4,sk4,2nd Powerplay Unit,pp2,5.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,,Kirill Kudryavtsev,Skater 5,sk5,2nd Powerplay Unit,pp2,59.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,,Thatcher Demko,Injured Reserve 1,ir1,Injured Reserve,ir,35.0,ir,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8480078.0,Filip Chytil,Injured Reserve 3,ir3,Injured Reserve,ir,77.0,ir,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8484798.0,Zeev Buium,Injured Reserve 4,ir4,Injured Reserve,ir,8.0,ir,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8478498.0,Jake DeBrusk,Injured Reserve 5,ir5,Injured Reserve,ir,74.0,ir,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8480012.0,Elias Pettersson,Injured Reserve 6,ir6,Injured Reserve,ir,40.0,ir,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8483395.0,Arshdeep Bains,Injured Reserve 7,ir7,Injured Reserve,ir,,dtd,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8481133.0,Cole Reinhardt,Injured Reserve 8,ir8,Injured Reserve,ir,29.0,out,False,2026-12-28
+vancouver-canucks,los-angeles-kings,,Ty Mueller,Skater 1,sk1,1st Penalty Kill Unit,pk1,39.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8482055.0,Drew O'Connor,Skater 2,sk2,1st Penalty Kill Unit,pk1,18.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,,Elias Nils Pettersson,Skater 3,sk3,1st Penalty Kill Unit,pk1,25.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8479425.0,Filip Hronek,Skater 4,sk4,1st Penalty Kill Unit,pk1,17.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,,Chase Wouters,Skater 1,sk1,2nd Penalty Kill Unit,pk2,21.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8478444.0,Brock Boeser,Skater 2,sk2,2nd Penalty Kill Unit,pk2,6.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8476467.0,Jamie Oleksiak,Skater 3,sk3,2nd Penalty Kill Unit,pk2,4.0,,False,2026-12-28
+vancouver-canucks,los-angeles-kings,8474568.0,Luke Schenn,Skater 4,sk4,2nd Penalty Kill Unit,pk2,2.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8477964.0,Ivan Barbashev,Left Wing,lw,Forwards 1,f1,49.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8478403.0,Jack Eichel,Center,c,Forwards 1,f1,9.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8475913.0,Mark Stone,Right Wing,rw,Forwards 1,f1,61.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,,Trevor Connelly,Left Wing,lw,Forwards 2,f2,24.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8476448.0,William Karlsson,Center,c,Forwards 2,f2,71.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8478483.0,Mitch Marner,Right Wing,rw,Forwards 2,f2,16.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,,Raphael Lavoie,Left Wing,lw,Forwards 3,f3,36.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8476881.0,Tomas Hertl,Center,c,Forwards 3,f3,48.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8483890.0,Braeden Bowman,Right Wing,rw,Forwards 3,f3,42.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,,Jonas Rondbjerg,Left Wing,lw,Forwards 4,f4,46.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8475343.0,Nic Dowd,Center,c,Forwards 4,f4,26.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8483553.0,Marc Gatcomb,Right Wing,rw,Forwards 4,f4,17.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8475188.0,Brayden McNabb,Left Defense,ld,Defense 1,d1,3.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8477447.0,Shea Theodore,Right Defense,rd,Defense 1,d1,27.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8478468.0,Jeremy Lauzon,Left Defense,ld,Defense 2,d2,3.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8478396.0,Noah Hanifin,Right Defense,rd,Defense 2,d2,15.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8478450.0,Parker Wotherspoon,Left Defense,ld,Defense 3,d3,29.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,,Dylan Coghlan,Right Defense,rd,Defense 3,d3,52.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8475913.0,Mark Stone,Skater 1,sk1,1st Powerplay Unit,pp1,61.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8476881.0,Tomas Hertl,Skater 2,sk2,1st Powerplay Unit,pp1,48.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,,Trevor Connelly,Skater 3,sk3,1st Powerplay Unit,pp1,24.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8478403.0,Jack Eichel,Skater 4,sk4,1st Powerplay Unit,pp1,9.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8478483.0,Mitch Marner,Skater 5,sk5,1st Powerplay Unit,pp1,16.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8477964.0,Ivan Barbashev,Skater 1,sk1,2nd Powerplay Unit,pp2,49.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8476448.0,William Karlsson,Skater 2,sk2,2nd Powerplay Unit,pp2,71.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8483890.0,Braeden Bowman,Skater 3,sk3,2nd Powerplay Unit,pp2,42.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8478396.0,Noah Hanifin,Skater 4,sk4,2nd Powerplay Unit,pp2,15.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8477447.0,Shea Theodore,Skater 5,sk5,2nd Powerplay Unit,pp2,27.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8479353.0,Brett Howden,Injured Reserve 1,ir1,Injured Reserve,ir,21.0,ir,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8478109.0,Victor Olofsson,Injured Reserve 2,ir2,Injured Reserve,ir,95.0,dtd,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8478397.0,Rasmus Andersson,Injured Reserve 3,ir3,Injured Reserve,ir,4.0,dtd,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8476448.0,William Karlsson,Skater 1,sk1,1st Penalty Kill Unit,pk1,71.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8478483.0,Mitch Marner,Skater 2,sk2,1st Penalty Kill Unit,pk1,16.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8475188.0,Brayden McNabb,Skater 3,sk3,1st Penalty Kill Unit,pk1,3.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8478468.0,Jeremy Lauzon,Skater 4,sk4,1st Penalty Kill Unit,pk1,3.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8475343.0,Nic Dowd,Skater 1,sk1,2nd Penalty Kill Unit,pk2,26.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8475913.0,Mark Stone,Skater 2,sk2,2nd Penalty Kill Unit,pk2,61.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8478450.0,Parker Wotherspoon,Skater 3,sk3,2nd Penalty Kill Unit,pk2,29.0,,False,2026-12-28
+vegas-golden-knights,minnesota-wild,8478396.0,Noah Hanifin,Skater 4,sk4,2nd Penalty Kill Unit,pk2,15.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,8481656.0,Aliaksei Protas,Left Wing,lw,Forwards 1,f1,21.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,8479400.0,Pierre-Luc Dubois,Center,c,Forwards 1,f1,80.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,8476880.0,Tom Wilson,Right Wing,rw,Forwards 1,f1,43.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,8484186.0,Ryan Leonard,Left Wing,lw,Forwards 2,f2,9.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,,Ilya Protas,Center,c,Forwards 2,f2,,,False,2026-12-28
+washington-capitals,edmonton-oilers,8477949.0,Alex Tuch,Right Wing,rw,Forwards 2,f2,89.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,8471214.0,Alex Ovechkin,Left Wing,lw,Forwards 3,f3,8.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,8478440.0,Dylan Strome,Center,c,Forwards 3,f3,17.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,8478463.0,Anthony Beauvillier,Right Wing,rw,Forwards 3,f3,72.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,8483573.0,Ethen Frank,Left Wing,lw,Forwards 4,f4,53.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,8482088.0,Justin Sourdif,Center,c,Forwards 4,f4,34.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,,Ivan Miroshnichenko,Right Wing,rw,Forwards 4,f4,63.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,8479345.0,Jakob Chychrun,Left Defense,ld,Defense 1,d1,6.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,8478911.0,Matt Roy,Right Defense,rd,Defense 1,d1,3.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,,Martin Fehervary,Left Defense,ld,Defense 2,d2,42.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,8480873.0,Rasmus Sandin,Right Defense,rd,Defense 2,d2,38.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,,Cole Hutson,Left Defense,ld,Defense 3,d3,,,False,2026-12-28
+washington-capitals,edmonton-oilers,8479576.0,Vincent Desharnais,Right Defense,rd,Defense 3,d3,73.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,,Ilya Protas,Skater 1,sk1,1st Powerplay Unit,pp1,,,False,2026-12-28
+washington-capitals,edmonton-oilers,8479400.0,Pierre-Luc Dubois,Skater 2,sk2,1st Powerplay Unit,pp1,80.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,8477949.0,Alex Tuch,Skater 3,sk3,1st Powerplay Unit,pp1,89.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,8484186.0,Ryan Leonard,Skater 4,sk4,1st Powerplay Unit,pp1,9.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,,Cole Hutson,Skater 5,sk5,1st Powerplay Unit,pp1,,,False,2026-12-28
+washington-capitals,edmonton-oilers,8476880.0,Tom Wilson,Skater 1,sk1,2nd Powerplay Unit,pp2,43.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,8478440.0,Dylan Strome,Skater 2,sk2,2nd Powerplay Unit,pp2,17.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,8479345.0,Jakob Chychrun,Skater 3,sk3,2nd Powerplay Unit,pp2,6.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,8471214.0,Alex Ovechkin,Skater 4,sk4,2nd Powerplay Unit,pp2,8.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,8480873.0,Rasmus Sandin,Skater 5,sk5,2nd Powerplay Unit,pp2,38.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,8476432.0,Boone Jenner,Injured Reserve 3,ir3,Injured Reserve,ir,22.0,out,False,2026-12-28
+washington-capitals,edmonton-oilers,8479385.0,Jordan Kyrou,Injured Reserve 4,ir4,Injured Reserve,ir,25.0,dtd,False,2026-12-28
+washington-capitals,edmonton-oilers,,Ilya Protas,Skater 1,sk1,1st Penalty Kill Unit,pk1,,,False,2026-12-28
+washington-capitals,edmonton-oilers,8477949.0,Alex Tuch,Skater 2,sk2,1st Penalty Kill Unit,pk1,89.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,,Martin Fehervary,Skater 3,sk3,1st Penalty Kill Unit,pk1,42.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,8478911.0,Matt Roy,Skater 4,sk4,1st Penalty Kill Unit,pk1,3.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,8478463.0,Anthony Beauvillier,Skater 1,sk1,2nd Penalty Kill Unit,pk2,72.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,8476880.0,Tom Wilson,Skater 2,sk2,2nd Penalty Kill Unit,pk2,43.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,8480873.0,Rasmus Sandin,Skater 3,sk3,2nd Penalty Kill Unit,pk2,38.0,,False,2026-12-28
+washington-capitals,edmonton-oilers,8479576.0,Vincent Desharnais,Skater 4,sk4,2nd Penalty Kill Unit,pk2,73.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8478398.0,Kyle Connor,Left Wing,lw,Forwards 1,f1,81.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8476460.0,Mark Scheifele,Center,c,Forwards 1,f1,55.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,,Viggo Björck,Right Wing,rw,Forwards 1,f1,61.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8482149.0,Cole Perfetti,Left Wing,lw,Forwards 2,f2,91.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8480289.0,Morgan Barron,Center,c,Forwards 2,f2,36.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8482110.0,Dawson Mercer,Right Wing,rw,Forwards 2,f2,19.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8482765.0,Isak Rosen,Left Wing,lw,Forwards 3,f3,63.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8476392.0,Adam Lowry,Center,c,Forwards 3,f3,17.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8480113.0,Alex Iafallo,Right Wing,rw,Forwards 3,f3,9.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8481043.0,Cole Koepke,Left Wing,lw,Forwards 4,f4,45.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8479393.0,Noah Gregor,Center,c,Forwards 4,f4,18.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,,Tyrel Bauer,Right Wing,rw,Forwards 4,f4,77.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8477504.0,Josh Morrissey,Left Defense,ld,Defense 1,d1,44.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,,Elias Salomonsson,Right Defense,rd,Defense 1,d1,57.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8480049.0,Dylan Samberg,Left Defense,ld,Defense 2,d2,54.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8480145.0,Neal Pionk,Right Defense,rd,Defense 2,d2,4.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8479983.0,Mario Ferraro,Left Defense,ld,Defense 3,d3,38.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8476331.0,Dylan DeMelo,Right Defense,rd,Defense 3,d3,2.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,,Viggo Björck,Skater 1,sk1,1st Powerplay Unit,pp1,61.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8476460.0,Mark Scheifele,Skater 2,sk2,1st Powerplay Unit,pp1,55.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8482149.0,Cole Perfetti,Skater 3,sk3,1st Powerplay Unit,pp1,91.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8477504.0,Josh Morrissey,Skater 4,sk4,1st Powerplay Unit,pp1,44.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8478398.0,Kyle Connor,Skater 5,sk5,1st Powerplay Unit,pp1,81.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8482765.0,Isak Rosen,Skater 1,sk1,2nd Powerplay Unit,pp2,63.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8482110.0,Dawson Mercer,Skater 2,sk2,2nd Powerplay Unit,pp2,19.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8480113.0,Alex Iafallo,Skater 3,sk3,2nd Powerplay Unit,pp2,9.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8480145.0,Neal Pionk,Skater 4,sk4,2nd Powerplay Unit,pp2,4.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,,Elias Salomonsson,Skater 5,sk5,2nd Powerplay Unit,pp2,57.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8475760.0,Nick Bjugstad,Injured Reserve 1,ir1,Injured Reserve,ir,77.0,ir,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8480014.0,Gabriel Vilardi,Injured Reserve 2,ir2,Injured Reserve,ir,13.0,ir,False,2026-12-28
+winnipeg-jets,san-jose-sharks,,Nico Daws,Injured Reserve 4,ir4,Injured Reserve,ir,35.0,ir,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8476392.0,Adam Lowry,Skater 1,sk1,1st Penalty Kill Unit,pk1,17.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8482110.0,Dawson Mercer,Skater 2,sk2,1st Penalty Kill Unit,pk1,19.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8480049.0,Dylan Samberg,Skater 3,sk3,1st Penalty Kill Unit,pk1,54.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8480145.0,Neal Pionk,Skater 4,sk4,1st Penalty Kill Unit,pk1,4.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8480289.0,Morgan Barron,Skater 1,sk1,2nd Penalty Kill Unit,pk2,36.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8478398.0,Kyle Connor,Skater 2,sk2,2nd Penalty Kill Unit,pk2,81.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8479983.0,Mario Ferraro,Skater 3,sk3,2nd Penalty Kill Unit,pk2,38.0,,False,2026-12-28
+winnipeg-jets,san-jose-sharks,8476331.0,Dylan DeMelo,Skater 4,sk4,2nd Penalty Kill Unit,pk2,2.0,,False,2026-12-28
