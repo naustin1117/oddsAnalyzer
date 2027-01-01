@@ -120145,3 +120145,387 @@ winnipeg-jets,calgary-flames,8480289.0,Morgan Barron,Skater 1,sk1,2nd Penalty Ki
 winnipeg-jets,calgary-flames,8478398.0,Kyle Connor,Skater 2,sk2,2nd Penalty Kill Unit,pk2,81.0,,False,2026-12-31
 winnipeg-jets,calgary-flames,8479983.0,Mario Ferraro,Skater 3,sk3,2nd Penalty Kill Unit,pk2,38.0,,False,2026-12-31
 winnipeg-jets,calgary-flames,8476331.0,Dylan DeMelo,Skater 4,sk4,2nd Penalty Kill Unit,pk2,2.0,,False,2026-12-31
+anaheim-ducks,new-jersey-devils,8481754.0,Nikita Nesterenko,Left Wing,lw,Forwards 1,f1,13.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,8484153.0,Leo Carlsson,Center,c,Forwards 1,f1,91.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,8483445.0,Cutter Gauthier,Right Wing,rw,Forwards 1,f1,61.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,8473986.0,Alex Killorn,Left Wing,lw,Forwards 2,f2,17.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,8475798.0,Mikael Granlund,Center,c,Forwards 2,f2,64.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,8484762.0,Beckett Sennecke,Right Wing,rw,Forwards 2,f2,45.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,,Nico Myatovic,Left Wing,lw,Forwards 3,f3,48.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,8480068.0,Ryan Poehling,Center,c,Forwards 3,f3,25.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,,Judd Caulfield,Right Wing,rw,Forwards 3,f3,28.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,8478421.0,A.J. Greer,Left Wing,lw,Forwards 4,f4,18.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,,Anton Wahlberg,Center,c,Forwards 4,f4,24.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,8482118.0,Sam Colangelo,Right Wing,rw,Forwards 4,f4,12.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,,Jackson Lacombe,Left Defense,ld,Defense 1,d1,2.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,8482178.0,Ian Moore,Right Defense,rd,Defense 1,d1,,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,,Stian Solberg,Left Defense,ld,Defense 2,d2,50.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,,Tristan Luneau,Right Defense,rd,Defense 2,d2,67.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,,Tyson Hinds,Left Defense,ld,Defense 3,d3,55.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,8481563.0,Drew Helleson,Right Defense,rd,Defense 3,d3,14.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,8484762.0,Beckett Sennecke,Skater 1,sk1,1st Powerplay Unit,pp1,45.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,8484153.0,Leo Carlsson,Skater 2,sk2,1st Powerplay Unit,pp1,91.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,8475798.0,Mikael Granlund,Skater 3,sk3,1st Powerplay Unit,pp1,64.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,,Jackson Lacombe,Skater 4,sk4,1st Powerplay Unit,pp1,2.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,8483445.0,Cutter Gauthier,Skater 5,sk5,1st Powerplay Unit,pp1,61.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,8473986.0,Alex Killorn,Skater 1,sk1,2nd Powerplay Unit,pp2,17.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,8480068.0,Ryan Poehling,Skater 2,sk2,2nd Powerplay Unit,pp2,25.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,,Judd Caulfield,Skater 3,sk3,2nd Powerplay Unit,pp2,28.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,,Stian Solberg,Skater 4,sk4,2nd Powerplay Unit,pp2,50.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,,Tristan Luneau,Skater 5,sk5,2nd Powerplay Unit,pp2,67.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,,Tim Washe,Injured Reserve 1,ir1,Injured Reserve,ir,,ir,False,2027-01-01
+anaheim-ducks,new-jersey-devils,8482408.0,Jeff Malott,Injured Reserve 2,ir2,Injured Reserve,ir,39.0,ir,False,2027-01-01
+anaheim-ducks,new-jersey-devils,8478873.0,Troy Terry,Injured Reserve 3,ir3,Injured Reserve,ir,19.0,out,False,2027-01-01
+anaheim-ducks,new-jersey-devils,,Ville Husso,Injured Reserve 4,ir4,Injured Reserve,ir,33.0,dtd,False,2027-01-01
+anaheim-ducks,new-jersey-devils,8480068.0,Ryan Poehling,Skater 1,sk1,1st Penalty Kill Unit,pk1,25.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,8473986.0,Alex Killorn,Skater 2,sk2,1st Penalty Kill Unit,pk1,17.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,,Jackson Lacombe,Skater 3,sk3,1st Penalty Kill Unit,pk1,2.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,8482178.0,Ian Moore,Skater 4,sk4,1st Penalty Kill Unit,pk1,,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,8475798.0,Mikael Granlund,Skater 1,sk1,2nd Penalty Kill Unit,pk2,64.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,,Judd Caulfield,Skater 2,sk2,2nd Penalty Kill Unit,pk2,28.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,,Tyson Hinds,Skater 3,sk3,2nd Penalty Kill Unit,pk2,55.0,,False,2027-01-01
+anaheim-ducks,new-jersey-devils,8481563.0,Drew Helleson,Skater 4,sk4,2nd Penalty Kill Unit,pk2,14.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8479987.0,Morgan Geekie,Left Wing,lw,Forwards 1,f1,39.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8478401.0,Pavel Zacha,Center,c,Forwards 1,f1,18.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8477956.0,David Pastrnak,Right Wing,rw,Forwards 1,f1,88.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8482175.0,JJ Peterka,Left Wing,lw,Forwards 2,f2,10.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,,Matthew Poitras,Center,c,Forwards 2,f2,51.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8482177.0,Marat Khusnutdinov,Right Wing,rw,Forwards 2,f2,92.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8479999.0,Casey Mittelstadt,Left Wing,lw,Forwards 3,f3,11.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8483489.0,Fraser Minten,Center,c,Forwards 3,f3,93.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,,James Hagens,Right Wing,rw,Forwards 3,f3,44.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8479661.0,Tanner Jeannot,Left Wing,lw,Forwards 4,f4,84.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,,Ivan Ivan,Center,c,Forwards 4,f4,49.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8480355.0,Mark Kastelic,Right Wing,rw,Forwards 4,f4,47.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8481219.0,Jonathan Aspirot,Left Defense,ld,Defense 1,d1,45.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8479325.0,Charlie McAvoy,Right Defense,rd,Defense 1,d1,73.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8482511.0,Mason Lohrei,Left Defense,ld,Defense 2,d2,6.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8480035.0,Henri Jokiharju,Right Defense,rd,Defense 2,d2,20.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,,Frederic Brunet,Left Defense,ld,Defense 3,d3,42.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8477365.0,Connor Clifton,Right Defense,rd,Defense 3,d3,75.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8482175.0,JJ Peterka,Skater 1,sk1,1st Powerplay Unit,pp1,10.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8478401.0,Pavel Zacha,Skater 2,sk2,1st Powerplay Unit,pp1,18.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8479987.0,Morgan Geekie,Skater 3,sk3,1st Powerplay Unit,pp1,39.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8477956.0,David Pastrnak,Skater 4,sk4,1st Powerplay Unit,pp1,88.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8479325.0,Charlie McAvoy,Skater 5,sk5,1st Powerplay Unit,pp1,73.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,,James Hagens,Skater 1,sk1,2nd Powerplay Unit,pp2,44.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8483489.0,Fraser Minten,Skater 2,sk2,2nd Powerplay Unit,pp2,93.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8479999.0,Casey Mittelstadt,Skater 3,sk3,2nd Powerplay Unit,pp2,11.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8477956.0,David Pastrnak,Skater 4,sk4,2nd Powerplay Unit,pp2,88.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8482511.0,Mason Lohrei,Skater 5,sk5,2nd Powerplay Unit,pp2,6.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8477496.0,Elias Lindholm,Injured Reserve 1,ir1,Injured Reserve,ir,28.0,ir,False,2027-01-01
+boston-bruins,chicago-blackhawks,8477507.0,Nikita Zadorov,Injured Reserve 3,ir3,Injured Reserve,ir,91.0,ir,False,2027-01-01
+boston-bruins,chicago-blackhawks,8476854.0,Hampus Lindholm,Injured Reserve 4,ir4,Injured Reserve,ir,27.0,ir,False,2027-01-01
+boston-bruins,chicago-blackhawks,8478840.0,Will Borgen,Injured Reserve 5,ir5,Injured Reserve,ir,17.0,ir,False,2027-01-01
+boston-bruins,chicago-blackhawks,8478401.0,Pavel Zacha,Skater 1,sk1,1st Penalty Kill Unit,pk1,18.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8479661.0,Tanner Jeannot,Skater 2,sk2,1st Penalty Kill Unit,pk1,84.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8481219.0,Jonathan Aspirot,Skater 3,sk3,1st Penalty Kill Unit,pk1,45.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8479325.0,Charlie McAvoy,Skater 4,sk4,1st Penalty Kill Unit,pk1,73.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8480355.0,Mark Kastelic,Skater 1,sk1,2nd Penalty Kill Unit,pk2,47.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8482177.0,Marat Khusnutdinov,Skater 2,sk2,2nd Penalty Kill Unit,pk2,92.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8480035.0,Henri Jokiharju,Skater 3,sk3,2nd Penalty Kill Unit,pk2,20.0,,False,2027-01-01
+boston-bruins,chicago-blackhawks,8477365.0,Connor Clifton,Skater 4,sk4,2nd Penalty Kill Unit,pk2,75.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,,Anton Frondell,Left Wing,lw,Forwards 1,f1,16.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,,Roman Kantserov,Center,c,Forwards 1,f1,80.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8477479.0,Tyler Bertuzzi,Right Wing,rw,Forwards 1,f1,59.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8484197.0,Oliver Moore,Left Wing,lw,Forwards 2,f2,11.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8483493.0,Frank Nazar,Center,c,Forwards 2,f2,,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8477987.0,Ryan Donato,Right Wing,rw,Forwards 2,f2,8.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8476882.0,Teuvo Teravainen,Left Wing,lw,Forwards 3,f3,86.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8483450.0,Ryan Greene,Center,c,Forwards 3,f3,20.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8474141.0,Patrick Kane,Right Wing,rw,Forwards 3,f3,88.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8482062.0,Cole Smith,Left Wing,lw,Forwards 4,f4,22.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8476822.0,Luke Glendening,Center,c,Forwards 4,f4,23.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8478233.0,Andrew Mangiapane,Right Wing,rw,Forwards 4,f4,88.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8481568.0,Alex Vlasic,Left Defense,ld,Defense 1,d1,72.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8483506.0,Sam Rinzel,Right Defense,rd,Defense 1,d1,6.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8482176.0,Wyatt Kaiser,Left Defense,ld,Defense 2,d2,,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8474013.0,Ian Cole,Right Defense,rd,Defense 2,d2,28.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8482807.0,Ethan Del Mastro,Left Defense,ld,Defense 3,d3,38.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8484783.0,Artyom Levshunov,Right Defense,rd,Defense 3,d3,55.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8477479.0,Tyler Bertuzzi,Skater 1,sk1,1st Powerplay Unit,pp1,59.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8483493.0,Frank Nazar,Skater 2,sk2,1st Powerplay Unit,pp1,,,False,2027-01-01
+chicago-blackhawks,boston-bruins,,Roman Kantserov,Skater 3,sk3,1st Powerplay Unit,pp1,80.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8483506.0,Sam Rinzel,Skater 4,sk4,1st Powerplay Unit,pp1,6.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8474141.0,Patrick Kane,Skater 5,sk5,1st Powerplay Unit,pp1,88.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8477987.0,Ryan Donato,Skater 1,sk1,2nd Powerplay Unit,pp2,8.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8484197.0,Oliver Moore,Skater 2,sk2,2nd Powerplay Unit,pp2,11.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8476882.0,Teuvo Teravainen,Skater 3,sk3,2nd Powerplay Unit,pp2,86.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8484783.0,Artyom Levshunov,Skater 4,sk4,2nd Powerplay Unit,pp2,55.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,,Anton Frondell,Skater 5,sk5,2nd Powerplay Unit,pp2,16.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8481524.0,Bowen Byram,Injured Reserve 1,ir1,Injured Reserve,ir,24.0,ir,False,2027-01-01
+chicago-blackhawks,boston-bruins,8484144.0,Connor Bedard,Injured Reserve 2,ir2,Injured Reserve,ir,98.0,out,False,2027-01-01
+chicago-blackhawks,boston-bruins,8483493.0,Frank Nazar,Skater 1,sk1,1st Penalty Kill Unit,pk1,,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8482062.0,Cole Smith,Skater 2,sk2,1st Penalty Kill Unit,pk1,22.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8481568.0,Alex Vlasic,Skater 3,sk3,1st Penalty Kill Unit,pk1,72.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8482176.0,Wyatt Kaiser,Skater 4,sk4,1st Penalty Kill Unit,pk1,,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8476822.0,Luke Glendening,Skater 1,sk1,2nd Penalty Kill Unit,pk2,23.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8476882.0,Teuvo Teravainen,Skater 2,sk2,2nd Penalty Kill Unit,pk2,86.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8482807.0,Ethan Del Mastro,Skater 3,sk3,2nd Penalty Kill Unit,pk2,38.0,,False,2027-01-01
+chicago-blackhawks,boston-bruins,8474013.0,Ian Cole,Skater 4,sk4,2nd Penalty Kill Unit,pk2,28.0,,False,2027-01-01
+florida-panthers,nashville-predators,8480801.0,Brady Tkachuk,Left Wing,lw,Forwards 1,f1,8.0,,False,2027-01-01
+florida-panthers,nashville-predators,,Aleksander Barkov,Center,c,Forwards 1,f1,16.0,,False,2027-01-01
+florida-panthers,nashville-predators,8477933.0,Sam Reinhart,Right Wing,rw,Forwards 1,f1,13.0,,False,2027-01-01
+florida-panthers,nashville-predators,8477409.0,Carter Verhaeghe,Left Wing,lw,Forwards 2,f2,23.0,,False,2027-01-01
+florida-panthers,nashville-predators,8477935.0,Sam Bennett,Center,c,Forwards 2,f2,9.0,,False,2027-01-01
+florida-panthers,nashville-predators,,Matthew Tkachuk,Right Wing,rw,Forwards 2,f2,19.0,,False,2027-01-01
+florida-panthers,nashville-predators,8480185.0,Eetu Luostarinen,Left Wing,lw,Forwards 3,f3,27.0,,False,2027-01-01
+florida-panthers,nashville-predators,8482113.0,Anton Lundell,Center,c,Forwards 3,f3,15.0,,False,2027-01-01
+florida-panthers,nashville-predators,8473419.0,Brad Marchand,Right Wing,rw,Forwards 3,f3,63.0,,False,2027-01-01
+florida-panthers,nashville-predators,8477903.0,Garnet Hathaway,Left Wing,lw,Forwards 4,f4,21.0,,False,2027-01-01
+florida-panthers,nashville-predators,8474189.0,Lars Eller,Center,c,Forwards 4,f4,20.0,,False,2027-01-01
+florida-panthers,nashville-predators,,Sandis Vilmanis,Right Wing,rw,Forwards 4,f4,95.0,,False,2027-01-01
+florida-panthers,nashville-predators,8478055.0,Gustav Forsling,Left Defense,ld,Defense 1,d1,42.0,,False,2027-01-01
+florida-panthers,nashville-predators,8477932.0,Aaron Ekblad,Right Defense,rd,Defense 1,d1,5.0,,False,2027-01-01
+florida-panthers,nashville-predators,8478859.0,Niko Mikkola,Left Defense,ld,Defense 2,d2,77.0,,False,2027-01-01
+florida-panthers,nashville-predators,8477495.0,Seth Jones,Right Defense,rd,Defense 2,d2,3.0,,False,2027-01-01
+florida-panthers,nashville-predators,8484304.0,Uvis Balinskis,Left Defense,ld,Defense 3,d3,26.0,,False,2027-01-01
+florida-panthers,nashville-predators,8475462.0,Radko Gudas,Right Defense,rd,Defense 3,d3,6.0,,False,2027-01-01
+florida-panthers,nashville-predators,8480801.0,Brady Tkachuk,Skater 1,sk1,1st Powerplay Unit,pp1,8.0,,False,2027-01-01
+florida-panthers,nashville-predators,,Aleksander Barkov,Skater 2,sk2,1st Powerplay Unit,pp1,16.0,,False,2027-01-01
+florida-panthers,nashville-predators,8477933.0,Sam Reinhart,Skater 3,sk3,1st Powerplay Unit,pp1,13.0,,False,2027-01-01
+florida-panthers,nashville-predators,8477495.0,Seth Jones,Skater 4,sk4,1st Powerplay Unit,pp1,3.0,,False,2027-01-01
+florida-panthers,nashville-predators,,Matthew Tkachuk,Skater 5,sk5,1st Powerplay Unit,pp1,19.0,,False,2027-01-01
+florida-panthers,nashville-predators,8477409.0,Carter Verhaeghe,Skater 1,sk1,2nd Powerplay Unit,pp2,23.0,,False,2027-01-01
+florida-panthers,nashville-predators,8482113.0,Anton Lundell,Skater 2,sk2,2nd Powerplay Unit,pp2,15.0,,False,2027-01-01
+florida-panthers,nashville-predators,8473419.0,Brad Marchand,Skater 3,sk3,2nd Powerplay Unit,pp2,63.0,,False,2027-01-01
+florida-panthers,nashville-predators,8477932.0,Aaron Ekblad,Skater 4,sk4,2nd Powerplay Unit,pp2,5.0,,False,2027-01-01
+florida-panthers,nashville-predators,8484304.0,Uvis Balinskis,Skater 5,sk5,2nd Powerplay Unit,pp2,26.0,,False,2027-01-01
+florida-panthers,nashville-predators,8479981.0,Jonah Gadjovich,Injured Reserve 1,ir1,Injured Reserve,ir,12.0,ir,False,2027-01-01
+florida-panthers,nashville-predators,,Aleksander Barkov,Skater 1,sk1,1st Penalty Kill Unit,pk1,16.0,,False,2027-01-01
+florida-panthers,nashville-predators,8477933.0,Sam Reinhart,Skater 2,sk2,1st Penalty Kill Unit,pk1,13.0,,False,2027-01-01
+florida-panthers,nashville-predators,8478055.0,Gustav Forsling,Skater 3,sk3,1st Penalty Kill Unit,pk1,42.0,,False,2027-01-01
+florida-panthers,nashville-predators,8477932.0,Aaron Ekblad,Skater 4,sk4,1st Penalty Kill Unit,pk1,5.0,,False,2027-01-01
+florida-panthers,nashville-predators,8482113.0,Anton Lundell,Skater 1,sk1,2nd Penalty Kill Unit,pk2,15.0,,False,2027-01-01
+florida-panthers,nashville-predators,8480185.0,Eetu Luostarinen,Skater 2,sk2,2nd Penalty Kill Unit,pk2,27.0,,False,2027-01-01
+florida-panthers,nashville-predators,8478859.0,Niko Mikkola,Skater 3,sk3,2nd Penalty Kill Unit,pk2,77.0,,False,2027-01-01
+florida-panthers,nashville-predators,8477495.0,Seth Jones,Skater 4,sk4,2nd Penalty Kill Unit,pk2,3.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8478864.0,Kirill Kaprizov,Left Wing,lw,Forwards 1,f1,97.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8478493.0,Joel Eriksson Ek,Center,c,Forwards 1,f1,14.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8481557.0,Matt Boldy,Right Wing,rw,Forwards 1,f1,12.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8476399.0,Blake Coleman,Left Wing,lw,Forwards 2,f2,20.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8477451.0,Ryan Hartman,Center,c,Forwards 2,f2,38.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,,Maxim Shabanov,Right Wing,rw,Forwards 2,f2,49.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8483525.0,Danila Yurov,Left Wing,lw,Forwards 3,f3,22.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8477446.0,Michael McCarron,Center,c,Forwards 3,f3,47.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8481553.0,Bobby Brink,Right Wing,rw,Forwards 3,f3,10.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8475220.0,Marcus Foligno,Left Wing,lw,Forwards 4,f4,17.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8473422.0,Nick Foligno,Center,c,Forwards 4,f4,17.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,,Rieger Lorenz,Right Wing,rw,Forwards 4,f4,61.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8480800.0,Quinn Hughes,Left Defense,ld,Defense 1,d1,43.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8474716.0,Jared Spurgeon,Right Defense,rd,Defense 1,d1,46.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8476463.0,Jonas Brodin,Left Defense,ld,Defense 2,d2,25.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8482122.0,Brock Faber,Right Defense,rd,Defense 2,d2,7.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,,Olli Maatta,Left Defense,ld,Defense 3,d3,3.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,,Matt Kiersted,Right Defense,rd,Defense 3,d3,26.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8481557.0,Matt Boldy,Skater 1,sk1,1st Powerplay Unit,pp1,12.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8478493.0,Joel Eriksson Ek,Skater 2,sk2,1st Powerplay Unit,pp1,14.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,,Maxim Shabanov,Skater 3,sk3,1st Powerplay Unit,pp1,49.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8480800.0,Quinn Hughes,Skater 4,sk4,1st Powerplay Unit,pp1,43.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8478864.0,Kirill Kaprizov,Skater 5,sk5,1st Powerplay Unit,pp1,97.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8476399.0,Blake Coleman,Skater 1,sk1,2nd Powerplay Unit,pp2,20.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8483525.0,Danila Yurov,Skater 2,sk2,2nd Powerplay Unit,pp2,22.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8477451.0,Ryan Hartman,Skater 3,sk3,2nd Powerplay Unit,pp2,38.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8482122.0,Brock Faber,Skater 4,sk4,2nd Powerplay Unit,pp2,7.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8481553.0,Bobby Brink,Skater 5,sk5,2nd Powerplay Unit,pp2,10.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8478508.0,Yakov Trenin,Injured Reserve 1,ir1,Injured Reserve,ir,13.0,out,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8474567.0,Zach Bogosian,Injured Reserve 2,ir2,Injured Reserve,ir,24.0,out,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8477446.0,Michael McCarron,Skater 1,sk1,1st Penalty Kill Unit,pk1,47.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8476399.0,Blake Coleman,Skater 2,sk2,1st Penalty Kill Unit,pk1,20.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,,Olli Maatta,Skater 3,sk3,1st Penalty Kill Unit,pk1,3.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8474716.0,Jared Spurgeon,Skater 4,sk4,1st Penalty Kill Unit,pk1,46.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8483525.0,Danila Yurov,Skater 1,sk1,2nd Penalty Kill Unit,pk2,22.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8481557.0,Matt Boldy,Skater 2,sk2,2nd Penalty Kill Unit,pk2,12.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8476463.0,Jonas Brodin,Skater 3,sk3,2nd Penalty Kill Unit,pk2,25.0,,False,2027-01-01
+minnesota-wild,pittsburgh-penguins,8482122.0,Brock Faber,Skater 4,sk4,2nd Penalty Kill Unit,pk2,7.0,,False,2027-01-01
+nashville-predators,florida-panthers,8479525.0,Ross Colton,Left Wing,lw,Forwards 1,f1,79.0,,False,2027-01-01
+nashville-predators,florida-panthers,8474564.0,Steven Stamkos,Center,c,Forwards 1,f1,91.0,,False,2027-01-01
+nashville-predators,florida-panthers,,Reid Schaefer,Right Wing,rw,Forwards 1,f1,49.0,,False,2027-01-01
+nashville-predators,florida-panthers,8476887.0,Filip Forsberg,Left Wing,lw,Forwards 2,f2,9.0,,False,2027-01-01
+nashville-predators,florida-panthers,8483524.0,Shane Wright,Center,c,Forwards 2,f2,15.0,,False,2027-01-01
+nashville-predators,florida-panthers,,Nils Hoglander,Right Wing,rw,Forwards 2,f2,21.0,,False,2027-01-01
+nashville-predators,florida-panthers,,Vitali Pinchuk,Left Wing,lw,Forwards 3,f3,51.0,,False,2027-01-01
+nashville-predators,florida-panthers,,Alex Kerfoot,Center,c,Forwards 3,f3,14.0,,False,2027-01-01
+nashville-predators,florida-panthers,8476539.0,Jonathan Marchessault,Right Wing,rw,Forwards 3,f3,81.0,,False,2027-01-01
+nashville-predators,florida-panthers,8475799.0,Nino Niederreiter,Left Wing,lw,Forwards 4,f4,62.0,,False,2027-01-01
+nashville-predators,florida-panthers,8480835.0,Jack Drury,Center,c,Forwards 4,f4,18.0,,False,2027-01-01
+nashville-predators,florida-panthers,8481726.0,Adam Edstrom,Right Wing,rw,Forwards 4,f4,84.0,,False,2027-01-01
+nashville-predators,florida-panthers,8474600.0,Roman Josi,Left Defense,ld,Defense 1,d1,59.0,,False,2027-01-01
+nashville-predators,florida-panthers,8482482.0,Adam Wilsby,Right Defense,rd,Defense 1,d1,2.0,,False,2027-01-01
+nashville-predators,florida-panthers,8476869.0,Brady Skjei,Left Defense,ld,Defense 2,d2,76.0,,False,2027-01-01
+nashville-predators,florida-panthers,8480246.0,Nick Perbix,Right Defense,rd,Defense 2,d2,48.0,,False,2027-01-01
+nashville-predators,florida-panthers,8479980.0,Nicolas Hague,Left Defense,ld,Defense 3,d3,41.0,,False,2027-01-01
+nashville-predators,florida-panthers,8481593.0,Jayden Struble,Right Defense,rd,Defense 3,d3,3.0,,False,2027-01-01
+nashville-predators,florida-panthers,8476887.0,Filip Forsberg,Skater 1,sk1,1st Powerplay Unit,pp1,9.0,,False,2027-01-01
+nashville-predators,florida-panthers,,Alex Kerfoot,Skater 2,sk2,1st Powerplay Unit,pp1,14.0,,False,2027-01-01
+nashville-predators,florida-panthers,8476539.0,Jonathan Marchessault,Skater 3,sk3,1st Powerplay Unit,pp1,81.0,,False,2027-01-01
+nashville-predators,florida-panthers,8474564.0,Steven Stamkos,Skater 4,sk4,1st Powerplay Unit,pp1,91.0,,False,2027-01-01
+nashville-predators,florida-panthers,8474600.0,Roman Josi,Skater 5,sk5,1st Powerplay Unit,pp1,59.0,,False,2027-01-01
+nashville-predators,florida-panthers,,Vitali Pinchuk,Skater 1,sk1,2nd Powerplay Unit,pp2,51.0,,False,2027-01-01
+nashville-predators,florida-panthers,8479525.0,Ross Colton,Skater 2,sk2,2nd Powerplay Unit,pp2,79.0,,False,2027-01-01
+nashville-predators,florida-panthers,8475799.0,Nino Niederreiter,Skater 3,sk3,2nd Powerplay Unit,pp2,62.0,,False,2027-01-01
+nashville-predators,florida-panthers,8483524.0,Shane Wright,Skater 4,sk4,2nd Powerplay Unit,pp2,15.0,,False,2027-01-01
+nashville-predators,florida-panthers,8476869.0,Brady Skjei,Skater 5,sk5,2nd Powerplay Unit,pp2,76.0,,False,2027-01-01
+nashville-predators,florida-panthers,8482145.0,Mavrik Bourque,Injured Reserve 1,ir1,Injured Reserve,ir,22.0,out,False,2027-01-01
+nashville-predators,florida-panthers,8475158.0,Ryan O'Reilly,Injured Reserve 2,ir2,Injured Reserve,ir,90.0,dtd,False,2027-01-01
+nashville-predators,florida-panthers,8480835.0,Jack Drury,Skater 1,sk1,1st Penalty Kill Unit,pk1,18.0,,False,2027-01-01
+nashville-predators,florida-panthers,8481726.0,Adam Edstrom,Skater 2,sk2,1st Penalty Kill Unit,pk1,84.0,,False,2027-01-01
+nashville-predators,florida-panthers,8476869.0,Brady Skjei,Skater 3,sk3,1st Penalty Kill Unit,pk1,76.0,,False,2027-01-01
+nashville-predators,florida-panthers,8481593.0,Jayden Struble,Skater 4,sk4,1st Penalty Kill Unit,pk1,3.0,,False,2027-01-01
+nashville-predators,florida-panthers,,Alex Kerfoot,Skater 1,sk1,2nd Penalty Kill Unit,pk2,14.0,,False,2027-01-01
+nashville-predators,florida-panthers,,Reid Schaefer,Skater 2,sk2,2nd Penalty Kill Unit,pk2,49.0,,False,2027-01-01
+nashville-predators,florida-panthers,8482482.0,Adam Wilsby,Skater 3,sk3,2nd Penalty Kill Unit,pk2,2.0,,False,2027-01-01
+nashville-predators,florida-panthers,8474600.0,Roman Josi,Skater 4,sk4,2nd Penalty Kill Unit,pk2,59.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8478414.0,Timo Meier,Left Wing,lw,Forwards 1,f1,28.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8481559.0,Jack Hughes,Center,c,Forwards 1,f1,86.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8477015.0,Connor Brown,Right Wing,rw,Forwards 1,f1,16.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8481721.0,Arseny Gritsyuk,Left Wing,lw,Forwards 2,f2,81.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8480002.0,Nico Hischier,Center,c,Forwards 2,f2,13.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8482146.0,Luke Evangelista,Right Wing,rw,Forwards 2,f2,77.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8480003.0,Jesper Boqvist,Left Wing,lw,Forwards 3,f3,70.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8479996.0,Cody Glass,Center,c,Forwards 3,f3,12.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8479407.0,Jesper Bratt,Right Wing,rw,Forwards 3,f3,63.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8477511.0,Anthony Mantha,Left Wing,lw,Forwards 4,f4,39.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,,Amadeus Lombardi,Center,c,Forwards 4,f4,93.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8478542.0,Evan Rodrigues,Right Wing,rw,Forwards 4,f4,17.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8482684.0,Luke Hughes,Left Defense,ld,Defense 1,d1,43.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,,Johnathan Kovacevic,Right Defense,rd,Defense 1,d1,8.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8478399.0,Jonas Siegenthaler,Left Defense,ld,Defense 2,d2,71.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8476462.0,Dougie Hamilton,Right Defense,rd,Defense 2,d2,7.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8480990.0,Declan Chisholm,Left Defense,ld,Defense 3,d3,47.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8475455.0,Brenden Dillon,Right Defense,rd,Defense 3,d3,5.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8479407.0,Jesper Bratt,Skater 1,sk1,1st Powerplay Unit,pp1,63.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8480002.0,Nico Hischier,Skater 2,sk2,1st Powerplay Unit,pp1,13.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8477015.0,Connor Brown,Skater 3,sk3,1st Powerplay Unit,pp1,16.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8481559.0,Jack Hughes,Skater 4,sk4,1st Powerplay Unit,pp1,86.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8482684.0,Luke Hughes,Skater 5,sk5,1st Powerplay Unit,pp1,43.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8477511.0,Anthony Mantha,Skater 1,sk1,2nd Powerplay Unit,pp2,39.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8482146.0,Luke Evangelista,Skater 2,sk2,2nd Powerplay Unit,pp2,77.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8478414.0,Timo Meier,Skater 3,sk3,2nd Powerplay Unit,pp2,28.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8481721.0,Arseny Gritsyuk,Skater 4,sk4,2nd Powerplay Unit,pp2,81.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8476462.0,Dougie Hamilton,Skater 5,sk5,2nd Powerplay Unit,pp2,7.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8477488.0,Brett Pesce,Injured Reserve 2,ir2,Injured Reserve,ir,22.0,ir,False,2027-01-01
+new-jersey-devils,anaheim-ducks,,Anton Silaev,Injured Reserve 4,ir4,Injured Reserve,ir,30.0,ir,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8480002.0,Nico Hischier,Skater 1,sk1,1st Penalty Kill Unit,pk1,13.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8477015.0,Connor Brown,Skater 2,sk2,1st Penalty Kill Unit,pk1,16.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8478399.0,Jonas Siegenthaler,Skater 3,sk3,1st Penalty Kill Unit,pk1,71.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8475455.0,Brenden Dillon,Skater 4,sk4,1st Penalty Kill Unit,pk1,5.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8478542.0,Evan Rodrigues,Skater 1,sk1,2nd Penalty Kill Unit,pk2,17.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8480003.0,Jesper Boqvist,Skater 2,sk2,2nd Penalty Kill Unit,pk2,70.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,,Johnathan Kovacevic,Skater 3,sk3,2nd Penalty Kill Unit,pk2,8.0,,False,2027-01-01
+new-jersey-devils,anaheim-ducks,8476462.0,Dougie Hamilton,Skater 4,sk4,2nd Penalty Kill Unit,pk2,7.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,,Alex Bump,Left Wing,lw,Forwards 1,f1,20.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,8477989.0,Christian Dvorak,Center,c,Forwards 1,f1,22.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,8478439.0,Travis Konecny,Right Wing,rw,Forwards 1,f1,11.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,8481533.0,Trevor Zegras,Left Wing,lw,Forwards 2,f2,46.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,8480220.0,Noah Cates,Center,c,Forwards 2,f2,27.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,8484387.0,Matvei Michkov,Right Wing,rw,Forwards 2,f2,39.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,8482159.0,Tyson Foerster,Left Wing,lw,Forwards 3,f3,71.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,,Denver Barkey,Center,c,Forwards 3,f3,86.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,,Cole Knuble,Right Wing,rw,Forwards 3,f3,54.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,8478569.0,Noel Acciari,Left Wing,lw,Forwards 4,f4,52.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,8476461.0,Sean Couturier,Center,c,Forwards 4,f4,14.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,,Porter Martone,Right Wing,rw,Forwards 4,f4,,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,8477948.0,Travis Sanheim,Left Defense,ld,Defense 1,d1,6.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,,Rasmus Ristolainen,Right Defense,rd,Defense 1,d1,55.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,8481122.0,Simon Benoit,Left Defense,ld,Defense 2,d2,44.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,8482142.0,Jamie Drysdale,Right Defense,rd,Defense 2,d2,9.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,8481546.0,Cam York,Left Defense,ld,Defense 3,d3,8.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,,Oliver Bonk,Right Defense,rd,Defense 3,d3,59.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,8482159.0,Tyson Foerster,Skater 1,sk1,1st Powerplay Unit,pp1,71.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,8477989.0,Christian Dvorak,Skater 2,sk2,1st Powerplay Unit,pp1,22.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,8478439.0,Travis Konecny,Skater 3,sk3,1st Powerplay Unit,pp1,11.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,8481533.0,Trevor Zegras,Skater 4,sk4,1st Powerplay Unit,pp1,46.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,,Oliver Bonk,Skater 5,sk5,1st Powerplay Unit,pp1,59.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,,Denver Barkey,Skater 1,sk1,2nd Powerplay Unit,pp2,86.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,8480220.0,Noah Cates,Skater 2,sk2,2nd Powerplay Unit,pp2,27.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,,Porter Martone,Skater 3,sk3,2nd Powerplay Unit,pp2,,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,8484387.0,Matvei Michkov,Skater 4,sk4,2nd Powerplay Unit,pp2,39.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,8482142.0,Jamie Drysdale,Skater 5,sk5,2nd Powerplay Unit,pp2,9.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,8483733.0,Nikita Grebenkin,Injured Reserve 1,ir1,Injured Reserve,ir,71.0,ir,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,8480015.0,Owen Tippett,Injured Reserve 3,ir3,Injured Reserve,ir,74.0,out,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,8476461.0,Sean Couturier,Skater 1,sk1,1st Penalty Kill Unit,pk1,14.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,8480220.0,Noah Cates,Skater 2,sk2,1st Penalty Kill Unit,pk1,27.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,8477948.0,Travis Sanheim,Skater 3,sk3,1st Penalty Kill Unit,pk1,6.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,8481546.0,Cam York,Skater 4,sk4,1st Penalty Kill Unit,pk1,8.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,8482159.0,Tyson Foerster,Skater 1,sk1,2nd Penalty Kill Unit,pk2,71.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,8477989.0,Christian Dvorak,Skater 2,sk2,2nd Penalty Kill Unit,pk2,22.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,8481122.0,Simon Benoit,Skater 3,sk3,2nd Penalty Kill Unit,pk2,44.0,,False,2027-01-01
+philadelphia-flyers,san-jose-sharks,,Rasmus Ristolainen,Skater 4,sk4,2nd Penalty Kill Unit,pk2,55.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8481582.0,Nicholas Robertson,Left Wing,lw,Forwards 1,f1,14.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8471675.0,Sidney Crosby,Center,c,Forwards 1,f1,87.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8475810.0,Bryan Rust,Right Wing,rw,Forwards 1,f1,17.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8478438.0,Tommy Novak,Left Wing,lw,Forwards 2,f2,18.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8485414.0,Ben Kindel,Center,c,Forwards 2,f2,81.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8471215.0,Evgeni Malkin,Right Wing,rw,Forwards 2,f2,71.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,,Rutger McGroarty,Left Wing,lw,Forwards 3,f3,2.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8482148.0,Hendrix Lapierre,Center,c,Forwards 3,f3,22.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8482758.0,Ville Koivunen,Right Wing,rw,Forwards 3,f3,41.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8481725.0,Elmer Soderblom,Left Wing,lw,Forwards 4,f4,,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,,Bill Zonnon,Center,c,Forwards 4,f4,23.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8480980.0,Connor Dewar,Right Wing,rw,Forwards 4,f4,19.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8481056.0,Spencer Stastney,Left Defense,ld,Defense 1,d1,24.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8474578.0,Erik Karlsson,Right Defense,rd,Defense 1,d1,65.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8479398.0,Samuel Girard,Left Defense,ld,Defense 2,d2,49.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8481527.0,Kaedan Korczak,Right Defense,rd,Defense 2,d2,6.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8477845.0,Trevor van Riemsdyk,Left Defense,ld,Defense 3,d3,57.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8471724.0,Kris Letang,Right Defense,rd,Defense 3,d3,58.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8475810.0,Bryan Rust,Skater 1,sk1,1st Powerplay Unit,pp1,17.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8471675.0,Sidney Crosby,Skater 2,sk2,1st Powerplay Unit,pp1,87.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8478438.0,Tommy Novak,Skater 3,sk3,1st Powerplay Unit,pp1,18.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8474578.0,Erik Karlsson,Skater 4,sk4,1st Powerplay Unit,pp1,65.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8471215.0,Evgeni Malkin,Skater 5,sk5,1st Powerplay Unit,pp1,71.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8481725.0,Elmer Soderblom,Skater 1,sk1,2nd Powerplay Unit,pp2,,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8485414.0,Ben Kindel,Skater 2,sk2,2nd Powerplay Unit,pp2,81.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,,Rutger McGroarty,Skater 3,sk3,2nd Powerplay Unit,pp2,2.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8471724.0,Kris Letang,Skater 4,sk4,2nd Powerplay Unit,pp2,58.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8482758.0,Ville Koivunen,Skater 5,sk5,2nd Powerplay Unit,pp2,41.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8477435.0,Ryan Graves,Injured Reserve 1,ir1,Injured Reserve,ir,27.0,ir,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,,Egor Chinakhov,Injured Reserve 2,ir2,Injured Reserve,ir,59.0,ir,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8476483.0,Rickard Rakell,Injured Reserve 3,ir3,Injured Reserve,ir,67.0,ir,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8481481.0,Blake Lizotte,Injured Reserve 4,ir4,Injured Reserve,ir,46.0,ir,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8485414.0,Ben Kindel,Skater 1,sk1,1st Penalty Kill Unit,pk1,81.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8480980.0,Connor Dewar,Skater 2,sk2,1st Penalty Kill Unit,pk1,19.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8481056.0,Spencer Stastney,Skater 3,sk3,1st Penalty Kill Unit,pk1,24.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8481527.0,Kaedan Korczak,Skater 4,sk4,1st Penalty Kill Unit,pk1,6.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,,Rutger McGroarty,Skater 1,sk1,2nd Penalty Kill Unit,pk2,2.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8481582.0,Nicholas Robertson,Skater 2,sk2,2nd Penalty Kill Unit,pk2,14.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8479398.0,Samuel Girard,Skater 3,sk3,2nd Penalty Kill Unit,pk2,49.0,,False,2027-01-01
+pittsburgh-penguins,minnesota-wild,8471724.0,Kris Letang,Skater 4,sk4,2nd Penalty Kill Unit,pk2,58.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,,Ivar Stenberg,Left Wing,lw,Forwards 1,f1,41.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8484801.0,Macklin Celebrini,Center,c,Forwards 1,f1,71.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8484227.0,Will Smith,Right Wing,rw,Forwards 1,f1,2.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8478975.0,Mason Marchment,Left Wing,lw,Forwards 2,f2,27.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8477505.0,Alexander Wennberg,Center,c,Forwards 2,f2,21.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8480748.0,Kiefer Sherwood,Right Wing,rw,Forwards 2,f2,44.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8475726.0,Tyler Toffoli,Left Wing,lw,Forwards 3,f3,73.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8485402.0,Michael Misa,Center,c,Forwards 3,f3,77.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8484911.0,Collin Graf,Right Wing,rw,Forwards 3,f3,51.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8476624.0,Barclay Goodrow,Left Wing,lw,Forwards 4,f4,23.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8478874.0,Adam Gaudette,Center,c,Forwards 4,f4,81.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,,Cameron Lund,Right Wing,rw,Forwards 4,f4,46.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8477498.0,Darnell Nurse,Left Defense,ld,Defense 1,d1,25.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,,Luca Cagnoni,Right Defense,rd,Defense 1,d1,42.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8484806.0,Sam Dickinson,Left Defense,ld,Defense 2,d2,,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8476885.0,Jacob Trouba,Right Defense,rd,Defense 2,d2,65.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8475200.0,Dmitry Orlov,Left Defense,ld,Defense 3,d3,9.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,,Nolan Allan,Right Defense,rd,Defense 3,d3,5.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,,Ivar Stenberg,Skater 1,sk1,1st Powerplay Unit,pp1,41.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8477505.0,Alexander Wennberg,Skater 2,sk2,1st Powerplay Unit,pp1,21.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8484227.0,Will Smith,Skater 3,sk3,1st Powerplay Unit,pp1,2.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8484801.0,Macklin Celebrini,Skater 4,sk4,1st Powerplay Unit,pp1,71.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,,Luca Cagnoni,Skater 5,sk5,1st Powerplay Unit,pp1,42.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8478975.0,Mason Marchment,Skater 1,sk1,2nd Powerplay Unit,pp2,27.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8485402.0,Michael Misa,Skater 2,sk2,2nd Powerplay Unit,pp2,77.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,,Cameron Lund,Skater 3,sk3,2nd Powerplay Unit,pp2,46.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8475200.0,Dmitry Orlov,Skater 4,sk4,2nd Powerplay Unit,pp2,9.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8475726.0,Tyler Toffoli,Skater 5,sk5,2nd Powerplay Unit,pp2,73.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8482859.0,Zack Ostapchuk,Injured Reserve 4,ir4,Injured Reserve,ir,63.0,ir,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8477505.0,Alexander Wennberg,Skater 1,sk1,1st Penalty Kill Unit,pk1,21.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8484911.0,Collin Graf,Skater 2,sk2,1st Penalty Kill Unit,pk1,51.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8477498.0,Darnell Nurse,Skater 3,sk3,1st Penalty Kill Unit,pk1,25.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8476885.0,Jacob Trouba,Skater 4,sk4,1st Penalty Kill Unit,pk1,65.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8476624.0,Barclay Goodrow,Skater 1,sk1,2nd Penalty Kill Unit,pk2,23.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8480748.0,Kiefer Sherwood,Skater 2,sk2,2nd Penalty Kill Unit,pk2,44.0,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,8484806.0,Sam Dickinson,Skater 3,sk3,2nd Penalty Kill Unit,pk2,,,False,2027-01-01
+san-jose-sharks,philadelphia-flyers,,Nolan Allan,Skater 4,sk4,2nd Penalty Kill Unit,pk2,5.0,,False,2027-01-01
